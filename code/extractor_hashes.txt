@@ -1,0 +1,10 @@
+b872852c3ddc4b14573626fab9224c5e1b026c0b9a3aa86cafaf97aa52a812be  aucx.py
+b872852c3ddc4b14573626fab9224c5e1b026c0b9a3aa86cafaf97aa52a812be  aucx_v2_round2.py
+4c106e8eec72624c0d28013454e2d8142037e9ac1a41fccbfc4f11495b3e211d  aucx_v1_round1.py
+frozen 2026-12-07 03:56
+9a74f45a73c2512e8b03cabc5e57e5292fde271ea7cdc0ca8ecf4774caf1e59a  aucx_v3_round3.py
+v3 frozen 2026-12-07 13:02 (round 3)
+9afbf04a5ab277c5f224f541096a8f37e1ca8bfd72de2e40ca42c808714c0019  aucx_v4_round4.py
+v4 frozen 2026-12-07 (round 4; after development sample 4; 147 unit tests pass)
+975a2b687af7f8ae1b76fc4c7d5fe7008b9a3a36c1f157375f72b2b2d59e5b67  aucx_v5_round5.py
+v5 frozen 2026-12-08 (round 5; after development sample 5; 165 unit tests pass)
