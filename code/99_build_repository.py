@@ -70,7 +70,7 @@ for c in ["ai", "ctrl"]:
     if WITH_VALUES:
         v = pd.read_parquet(ROOT / "Dados" / f"aucs_{c}.parquet")
         v[[k for k in v.columns if k not in TEXT_COLS]].to_csv(
-            OUT / "data" / "corpus" / f"auc_values_{c}.csv.gz", index=False)
+            OUT / "data" / "corpus" / f"auc_values_{c}.csv.gz", index=False, compression={"method": "gzip", "mtime": 0})
 
 # LLM reads and adjudications (JSON written by the blinded agents, unchanged)
 for d in sorted((ROOT / "Dados").glob("llm_*")):
@@ -93,7 +93,10 @@ if (ROOT / "Resultados" / "sim" / "power_summary.csv").exists():      # simulati
     for n in ["power_summary.csv", "power_replicates.csv"]:
         shutil.copy(ROOT / "Resultados" / "sim" / n, OUT / "results" / "simulation")
 if WITH_VALUES and (ROOT / "Resultados" / "final").exists():
-    shutil.copytree(ROOT / "Resultados" / "final", OUT / "results" / "final")
+    shutil.copytree(ROOT / "Resultados" / "final", OUT / "results" / "final",
+                    ignore=shutil.ignore_patterns("S5_points.csv", "*.rds"))
+    shutil.copy(ROOT / "Resultados" / "flow_counts.json", OUT / "results" / "final")
+    shutil.copy(ROOT / "Dados" / "PROTOCOL_DEPOSIT.txt", OUT / "docs")
 shutil.copy(ROOT / "Protocol_AUC.md", OUT / "docs")
 
 # manifest with hashes

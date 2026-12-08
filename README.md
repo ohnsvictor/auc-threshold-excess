@@ -2,7 +2,7 @@
 
 Materials for a meta-research study that asks whether area under the receiver operating characteristic curve (AUC) values reported in medical-imaging artificial intelligence (AI) abstracts pile up just above 0.70, 0.80 and 0.90.
 
-**Status (December 8, 2026).** Extraction is validated and the analysis code is written and tested on simulated data. The protocol (`docs/Protocol_AUC.md`) and the analysis code were deposited here, under the tag `protocol-v1`, before any distribution of the extracted AUC values was examined. The study is not registered in a registry: this public commit is the time stamp. Commits after the tag add the corpus-wide extracted values and the results.
+**Status (December 8, 2026).** Extraction is validated and the analysis code is written and tested on simulated data. The protocol (`docs/Protocol_AUC.md`) and the analysis code were deposited here, under the tag `protocol-v1`, before any distribution of the extracted AUC values was examined. The study is not registered in a registry: this public commit is the time stamp. Commits after the tag add the corpus-wide extracted values and the results. The extracted values are in `data/corpus/auc_values_*.csv.gz` and the results, figures and tables in `results/final/`.
 
 ## What is here
 
