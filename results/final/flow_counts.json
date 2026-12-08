@@ -1,0 +1,26 @@
+{
+ "ai": {
+  "records_retrieved": 26115,
+  "excluded_review_or_case_report": 1070,
+  "excluded_no_auc_value": 1941,
+  "eligible_abstracts": 23104,
+  "values_extracted": 77033,
+  "excluded_c_statistic": 4709,
+  "excluded_fewer_than_2_decimals": 375,
+  "excluded_outside_0.50_0.999": 1386,
+  "values_analysed": 70563,
+  "abstracts_analysed": 21910
+ },
+ "ctrl": {
+  "records_retrieved": 52148,
+  "excluded_review_or_case_report": 2369,
+  "excluded_no_auc_value": 6329,
+  "eligible_abstracts": 43448,
+  "values_extracted": 106103,
+  "excluded_c_statistic": 6342,
+  "excluded_fewer_than_2_decimals": 767,
+  "excluded_outside_0.50_0.999": 2351,
+  "values_analysed": 96643,
+  "abstracts_analysed": 40484
+ }
+}

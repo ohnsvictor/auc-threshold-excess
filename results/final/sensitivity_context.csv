@@ -1,0 +1,4 @@
+analysis,stat,estimate,lo,hi,values
+S1 with abstract-level context,internal,1.00490340487426,0.965987102878028,1.0461352115944,37044
+S1 with abstract-level context,external,1.08804144068822,1.00734156654487,1.17429186058922,8710
+S1 with abstract-level context,ratio,0.923589274539607,0.848170052555656,1.00739224655549,

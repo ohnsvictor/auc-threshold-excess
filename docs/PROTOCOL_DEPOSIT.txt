@@ -1,0 +1,5 @@
+Protocol and analysis code publicly deposited before analysis of the extracted values.
+Repository: https://github.com/ohnsvictor/auc-threshold-excess
+Tag: protocol-v1
+Commit: 99bc69c4b2157e80167f8eb8bdd14b7568327b73
+Repository made public and lock opened: 2026-12-08T17:39:24Z

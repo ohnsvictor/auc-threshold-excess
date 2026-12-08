@@ -1,0 +1,7 @@
+corpus,bin,TP,FP,FN,precision,recall
+ai,Just above a threshold,72,3,6,0.96,0.9230769230769231
+ai,Just below a threshold,72,2,4,0.972972972972973,0.9473684210526315
+ai,Other bins,682,16,27,0.9770773638968482,0.9619181946403385
+ctrl,Just above a threshold,34,0,1,1.0,0.9714285714285714
+ctrl,Just below a threshold,26,0,2,1.0,0.9285714285714286
+ctrl,Other bins,347,9,28,0.9747191011235955,0.9253333333333333
