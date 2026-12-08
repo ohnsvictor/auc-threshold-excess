@@ -4,6 +4,8 @@ Materials for a meta-research study that asks whether area under the receiver op
 
 **Status (December 8, 2026).** Extraction is validated and the analysis code is written and tested on simulated data. The protocol (`docs/Protocol_AUC.md`) and the analysis code were deposited here, under the tag `protocol-v1`, before any distribution of the extracted AUC values was examined. The study is not registered in a registry: this public commit is the time stamp. Commits after the tag add the corpus-wide extracted values and the results. The extracted values are in `data/corpus/auc_values_*.csv.gz` and the results, figures and tables in `results/final/`.
 
+**Exploratory analyses.** `code/R/14_posthoc_trailing_zero.R`, `code/R/15_exploratory.R` and `code/22_figures_exploratory.py` were written after the protocol results were seen. Their output is in `results/final/exploratory/` and in the figures named `FigureE*`. They are not part of the protocol.
+
 ## What is here
 
 | Folder | Content |
