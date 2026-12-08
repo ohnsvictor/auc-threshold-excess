@@ -1,0 +1,6 @@
+[
+{"row_id": "D039", "is_auc": "yes", "context": "unspecified", "reason": "OV area under ROC curve 0.873; single cohort, no validation split described."},
+{"row_id": "D040", "is_auc": "yes", "context": "unspecified", "reason": "FNPS area under ROC curve 0.880; single cohort, no validation split described."},
+{"row_id": "D041", "is_auc": "yes", "context": "unspecified", "reason": "FNPO area under ROC curve 0.969; single cohort, no validation split described."},
+{"row_id": "C041", "is_auc": null, "context": "internal", "reason": "AUC 0.843 is the internal validation set from hospital 1."}
+]

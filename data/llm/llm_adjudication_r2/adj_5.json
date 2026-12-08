@@ -1,0 +1,572 @@
+[
+ {
+  "row_id": "D015",
+  "is_auc": "no",
+  "context": null,
+  "reason": "CI lower bound"
+ },
+ {
+  "row_id": "D016",
+  "is_auc": "no",
+  "context": null,
+  "reason": "CI upper bound"
+ },
+ {
+  "row_id": "C219",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Random test splits of same dataset"
+ },
+ {
+  "row_id": "C075",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "No validation scheme stated"
+ },
+ {
+  "row_id": "C095",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "No validation scheme stated"
+ },
+ {
+  "row_id": "C116",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "No validation scheme stated"
+ },
+ {
+  "row_id": "C243",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "No validation scheme stated"
+ },
+ {
+  "row_id": "D037",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Delta AUC difference"
+ },
+ {
+  "row_id": "D038",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Delta AUC difference"
+ },
+ {
+  "row_id": "C023",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Classifier on 86 subjects; evaluation scheme not stated"
+ },
+ {
+  "row_id": "D094",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Magnitude of AUC variation, a difference"
+ },
+ {
+  "row_id": "D095",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Magnitude of AUC variation, a difference"
+ },
+ {
+  "row_id": "D091",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Az value point estimate; no split described"
+ },
+ {
+  "row_id": "C050",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup AUCs 'respectively' without explicit cohort"
+ },
+ {
+  "row_id": "C245",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup AUCs 'respectively' without explicit cohort"
+ },
+ {
+  "row_id": "C006",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Validation set split from TCGA cohort"
+ },
+ {
+  "row_id": "C042",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C112",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Validation set split from TCGA cohort"
+ },
+ {
+  "row_id": "C146",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C155",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C158",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C172",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C196",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C229",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C233",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Mutation prediction cohort not specified"
+ },
+ {
+  "row_id": "C088",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Previously reported signature; cohort/validation unclear"
+ },
+ {
+  "row_id": "C098",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Previously reported signature; cohort/validation unclear"
+ },
+ {
+  "row_id": "C102",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup analysis set not stated"
+ },
+ {
+  "row_id": "C126",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup analysis set not stated"
+ },
+ {
+  "row_id": "C152",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup analysis set not stated"
+ },
+ {
+  "row_id": "C187",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Subgroup analysis set not stated"
+ },
+ {
+  "row_id": "D012",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC of second-opinion reports"
+ },
+ {
+  "row_id": "D013",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC of second-opinion reports"
+ },
+ {
+  "row_id": "D110",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Upper bound 'no higher than'"
+ },
+ {
+  "row_id": "C069",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Training/validation on combined datasets, not external set"
+ },
+ {
+  "row_id": "C045",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Internal validation set"
+ },
+ {
+  "row_id": "C046",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Internal validation set"
+ },
+ {
+  "row_id": "C071",
+  "is_auc": null,
+  "context": "external",
+  "reason": "External validation set"
+ },
+ {
+  "row_id": "C203",
+  "is_auc": null,
+  "context": "external",
+  "reason": "External validation set"
+ },
+ {
+  "row_id": "D058",
+  "is_auc": "yes",
+  "context": "external",
+  "reason": "Validation set from different database (CGGA)"
+ },
+ {
+  "row_id": "D059",
+  "is_auc": "yes",
+  "context": "training",
+  "reason": "Training set AUC"
+ },
+ {
+  "row_id": "D103",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Accuracy value"
+ },
+ {
+  "row_id": "D104",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "Test set AUC, bootstrap from same dataset"
+ },
+ {
+  "row_id": "D105",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "Final AUC with bootstrap validation, same dataset"
+ },
+ {
+  "row_id": "D106",
+  "is_auc": "yes",
+  "context": "training",
+  "reason": "Training set AUC"
+ },
+ {
+  "row_id": "D125",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Range endpoint of AUCs for age/ethnicity"
+ },
+ {
+  "row_id": "D126",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "Held-out test data AUC"
+ },
+ {
+  "row_id": "D134",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D135",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D136",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D137",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D138",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D139",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D140",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "D141",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "AUC per 'all in AUC'"
+ },
+ {
+  "row_id": "C009",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Western-derived scores validated in new Chinese cohort"
+ },
+ {
+  "row_id": "C140",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Western-derived scores validated in new Chinese cohort"
+ },
+ {
+  "row_id": "C212",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Western-derived scores validated in new Chinese cohort"
+ },
+ {
+  "row_id": "C218",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Western-derived scores validated in new Chinese cohort"
+ },
+ {
+  "row_id": "C064",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Repeated random subsampling validation"
+ },
+ {
+  "row_id": "D030",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Single uniform cutoff AUC point estimate"
+ },
+ {
+  "row_id": "C053",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Labelled internal validation"
+ },
+ {
+  "row_id": "C105",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Clinical model first value, internal validation"
+ },
+ {
+  "row_id": "C194",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Merged model first value, internal validation"
+ },
+ {
+  "row_id": "C211",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Labelled external validation"
+ },
+ {
+  "row_id": "D049",
+  "is_auc": "no",
+  "context": null,
+  "reason": "CI lower bound"
+ },
+ {
+  "row_id": "C007",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for complication AUCs not stated"
+ },
+ {
+  "row_id": "C025",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for complication AUCs not stated"
+ },
+ {
+  "row_id": "C032",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for risk-grade AUCs not stated"
+ },
+ {
+  "row_id": "C070",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for risk-grade AUCs not stated"
+ },
+ {
+  "row_id": "C087",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for risk-grade AUCs not stated"
+ },
+ {
+  "row_id": "C133",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for complication AUCs not stated"
+ },
+ {
+  "row_id": "C157",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for risk-grade AUCs not stated"
+ },
+ {
+  "row_id": "C178",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for risk-grade AUCs not stated"
+ },
+ {
+  "row_id": "C200",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Cohort for complication AUCs not stated"
+ },
+ {
+  "row_id": "C029",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Validation cohort, single-source 140 patients"
+ },
+ {
+  "row_id": "C154",
+  "is_auc": null,
+  "context": "training",
+  "reason": "Training cohort"
+ },
+ {
+  "row_id": "D080",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Range endpoint of AUCs (69.1-73.3%)"
+ },
+ {
+  "row_id": "C083",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Repeated k-fold validation"
+ },
+ {
+  "row_id": "C191",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Repeated k-fold validation"
+ },
+ {
+  "row_id": "C226",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Repeated k-fold validation"
+ },
+ {
+  "row_id": "C018",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "First 0.805 is internal validation set"
+ },
+ {
+  "row_id": "C134",
+  "is_auc": null,
+  "context": "external",
+  "reason": "R model in external validation set"
+ },
+ {
+  "row_id": "C138",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "R model in internal validation set"
+ },
+ {
+  "row_id": "C185",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Second 0.805 is external validation set"
+ },
+ {
+  "row_id": "C026",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Internal validation group"
+ },
+ {
+  "row_id": "C039",
+  "is_auc": null,
+  "context": "external",
+  "reason": "External validation group"
+ },
+ {
+  "row_id": "C063",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Nomogram second value, external validation"
+ },
+ {
+  "row_id": "C072",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Clinical model first value, internal"
+ },
+ {
+  "row_id": "C121",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Radiologist first value, internal"
+ },
+ {
+  "row_id": "C186",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Internal validation group"
+ },
+ {
+  "row_id": "C198",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Internal validation group"
+ },
+ {
+  "row_id": "C205",
+  "is_auc": null,
+  "context": "external",
+  "reason": "External validation group"
+ },
+ {
+  "row_id": "D010",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Approximate AUC point estimate"
+ },
+ {
+  "row_id": "D011",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Approximate AUC point estimate"
+ }
+]

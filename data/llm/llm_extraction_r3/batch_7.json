@@ -1,0 +1,1244 @@
+[
+ {
+  "abstract_id": "X301",
+  "value_as_written": "100%",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X301",
+  "value_as_written": "98.3%",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X302",
+  "value_as_written": "0.879",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "model 1"
+ },
+ {
+  "abstract_id": "X302",
+  "value_as_written": "0.882",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "model 2"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.96",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.96",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "testing cohort"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.90",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporally independent internal validation"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.93",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.94",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "PSA gray zone"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.96",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "PSA gray zone, testing"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.88",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "PSA gray zone, temporal internal"
+ },
+ {
+  "abstract_id": "X303",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "PSA gray zone"
+ },
+ {
+  "abstract_id": "X304",
+  "value_as_written": "0.887",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "held-out test; PR-AUC excluded"
+ },
+ {
+  "abstract_id": "X305",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X306",
+  "value_as_written": "84%",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "ASL+DTI+structural"
+ },
+ {
+  "abstract_id": "X306",
+  "value_as_written": "72%",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "structural MRI alone"
+ },
+ {
+  "abstract_id": "X307",
+  "value_as_written": "0.95",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "closed apex"
+ },
+ {
+  "abstract_id": "X307",
+  "value_as_written": "0.65",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "open apex"
+ },
+ {
+  "abstract_id": "X308",
+  "value_as_written": "0.83",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "dALFF"
+ },
+ {
+  "abstract_id": "X308",
+  "value_as_written": "0.71",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "dReHo"
+ },
+ {
+  "abstract_id": "X309",
+  "value_as_written": "0.956",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "AI-1"
+ },
+ {
+  "abstract_id": "X309",
+  "value_as_written": "0.922",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "AI-2"
+ },
+ {
+  "abstract_id": "X309",
+  "value_as_written": "0.920",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "AI-3"
+ },
+ {
+  "abstract_id": "X310",
+  "value_as_written": "0.85",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X310",
+  "value_as_written": "0.80",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "test set"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.83",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "MGC"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.84",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "high-risk features"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.54",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "worrisome features"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.77",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "radiomic features"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.92",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "radiomics + MGC"
+ },
+ {
+  "abstract_id": "X311",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "10-fold CV; 'AUC>0.80' not counted"
+ },
+ {
+  "abstract_id": "X312",
+  "value_as_written": "0.92",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "clinical+CT+ICEBERG"
+ },
+ {
+  "abstract_id": "X313",
+  "value_as_written": "0.81",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "test set"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.88",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": true,
+  "notes": "published models, validation"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.95",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": true,
+  "notes": "published models, validation"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.71",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "own models, validation"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.79",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "own models, validation"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.44",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "all six models, external"
+ },
+ {
+  "abstract_id": "X314",
+  "value_as_written": "0.65",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "all six models, external"
+ },
+ {
+  "abstract_id": "X315",
+  "value_as_written": "0.76",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az; same value for ADC cutoff and visual inspection"
+ },
+ {
+  "abstract_id": "X316",
+  "value_as_written": "0.783",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X316",
+  "value_as_written": "0.741",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "testing"
+ },
+ {
+  "abstract_id": "X316",
+  "value_as_written": "0.814",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "+CT report"
+ },
+ {
+  "abstract_id": "X316",
+  "value_as_written": "0.813",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "+CT report"
+ },
+ {
+  "abstract_id": "X317",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.857",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.856",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.843",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.654",
+  "metric": "C-index",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.668",
+  "metric": "C-index",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X318",
+  "value_as_written": "0.610",
+  "metric": "C-index",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X319",
+  "value_as_written": "0.976",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "repeated 5-fold CV"
+ },
+ {
+  "abstract_id": "X319",
+  "value_as_written": "0.811",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "independent test set, MCI conversion"
+ },
+ {
+  "abstract_id": "X320",
+  "value_as_written": "0.72",
+  "metric": "C-index",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X321",
+  "value_as_written": ".82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "single best marker"
+ },
+ {
+  "abstract_id": "X321",
+  "value_as_written": "0.96",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "cross-validated logistic regression"
+ },
+ {
+  "abstract_id": "X322",
+  "value_as_written": "0.93",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X322",
+  "value_as_written": "0.97",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X322",
+  "value_as_written": "0.85",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X322",
+  "value_as_written": "0.94",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.699",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "VAI for IR"
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.680",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LAP for IR"
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.624",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "VAI for FAI"
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.582",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LAP for FAI"
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.717",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "BMI for HOMA-IR"
+ },
+ {
+  "abstract_id": "X323",
+  "value_as_written": "0.648",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "HOMA-IR for FAI"
+ },
+ {
+  "abstract_id": "X324",
+  "value_as_written": ".855",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.836",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.822",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.817",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.730",
+  "metric": "C-index",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.722",
+  "metric": "C-index",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.720",
+  "metric": "C-index",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.825",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "integrated model"
+ },
+ {
+  "abstract_id": "X325",
+  "value_as_written": "0.741",
+  "metric": "C-index",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "integrated model"
+ },
+ {
+  "abstract_id": "X326",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LOO CV, texture+shape SVM"
+ },
+ {
+  "abstract_id": "X326",
+  "value_as_written": "0.68",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "MTV"
+ },
+ {
+  "abstract_id": "X326",
+  "value_as_written": "0.65",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "MTV+histology"
+ },
+ {
+  "abstract_id": "X327",
+  "value_as_written": "0.88",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Model 2"
+ },
+ {
+  "abstract_id": "X328",
+  "value_as_written": ".876",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "repeated splits"
+ },
+ {
+  "abstract_id": "X328",
+  "value_as_written": ".504",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "clinical-only"
+ },
+ {
+  "abstract_id": "X329",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "cart-based model on handheld FoCUS test set"
+ },
+ {
+  "abstract_id": "X329",
+  "value_as_written": "0.94",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "fine-tuned"
+ },
+ {
+  "abstract_id": "X329",
+  "value_as_written": "0.97",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporal external validation"
+ },
+ {
+  "abstract_id": "X330",
+  "value_as_written": "0.778",
+  "metric": "C-index",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "nomogram of MRI variables"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.54",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": true,
+  "notes": "volume-averaged"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.73",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": true,
+  "notes": "volume-averaged"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.71",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "voxelized"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.79",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "voxelized"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.84",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "all combined, pCR"
+ },
+ {
+  "abstract_id": "X331",
+  "value_as_written": "0.89",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "all combined, GR"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.930",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "T stage"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.818",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "T stage"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.978",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LNM"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.854",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LNM"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.900",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporal, T stage"
+ },
+ {
+  "abstract_id": "X332",
+  "value_as_written": "0.800",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporal, LNM"
+ },
+ {
+  "abstract_id": "X333",
+  "value_as_written": "0.872",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "novel scores"
+ },
+ {
+  "abstract_id": "X333",
+  "value_as_written": "0.735",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "raw scores"
+ },
+ {
+  "abstract_id": "X334",
+  "value_as_written": "0.914",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X335",
+  "value_as_written": "0.986",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "CRIM"
+ },
+ {
+  "abstract_id": "X335",
+  "value_as_written": "0.979",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "CRIM"
+ },
+ {
+  "abstract_id": "X335",
+  "value_as_written": "0.956",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "external cohort"
+ },
+ {
+  "abstract_id": "X335",
+  "value_as_written": "1.000",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "external cohort"
+ },
+ {
+  "abstract_id": "X335",
+  "value_as_written": "1.000",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "external cohort"
+ },
+ {
+  "abstract_id": "X336",
+  "value_as_written": "0.870",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "nomogram"
+ },
+ {
+  "abstract_id": "X336",
+  "value_as_written": "0.818",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "nomogram, test"
+ },
+ {
+  "abstract_id": "X337",
+  "value_as_written": "0.650",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LUS>15"
+ },
+ {
+  "abstract_id": "X338",
+  "value_as_written": "0.867",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "MKL"
+ },
+ {
+  "abstract_id": "X339",
+  "value_as_written": "-0.70",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "printed with minus sign"
+ },
+ {
+  "abstract_id": "X339",
+  "value_as_written": "0.89",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X340",
+  "value_as_written": "0.939",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X341",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "baseline"
+ },
+ {
+  "abstract_id": "X341",
+  "value_as_written": "0.895",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "symmetry arch 1"
+ },
+ {
+  "abstract_id": "X341",
+  "value_as_written": "0.88",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "symmetry arch 2"
+ },
+ {
+  "abstract_id": "X341",
+  "value_as_written": "0.884",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporal arch 1"
+ },
+ {
+  "abstract_id": "X341",
+  "value_as_written": "0.879",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "temporal arch 2"
+ },
+ {
+  "abstract_id": "X342",
+  "value_as_written": "0.723",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "PI-RADS PZ"
+ },
+ {
+  "abstract_id": "X342",
+  "value_as_written": "0.901",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "integrative model PZ"
+ },
+ {
+  "abstract_id": "X342",
+  "value_as_written": "0.879",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "optimism-corrected bootstrap"
+ },
+ {
+  "abstract_id": "X342",
+  "value_as_written": "0.670",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "PI-RADS TZ"
+ },
+ {
+  "abstract_id": "X343",
+  "value_as_written": "0.970",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X344",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "longitudinal"
+ },
+ {
+  "abstract_id": "X344",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "cross-sectional"
+ },
+ {
+  "abstract_id": "X345",
+  "value_as_written": "0.842",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "fusion model; holdout hospital test"
+ },
+ {
+  "abstract_id": "X346",
+  "value_as_written": "0.89",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X346",
+  "value_as_written": "0.83",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X347",
+  "value_as_written": "0.9307",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "2D-CNN"
+ },
+ {
+  "abstract_id": "X347",
+  "value_as_written": "0.9541",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "3D-CNN"
+ },
+ {
+  "abstract_id": "X348",
+  "value_as_written": "0.96",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "cross-validation"
+ },
+ {
+  "abstract_id": "X349",
+  "value_as_written": "0.904",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "X349",
+  "value_as_written": "0.892",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "0.632 bootstrap"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "baseline ImageOnly, US dataset"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.88",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "baseline Heatmaps, US dataset"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.56",
+  "metric": "AUC",
+  "context": "external",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "baseline ImageOnly, unseen population"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.72",
+  "metric": "AUC",
+  "context": "external",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "baseline Heatmaps, unseen population"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.61",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "retrained ImageOnly"
+ },
+ {
+  "abstract_id": "X350",
+  "value_as_written": "0.69",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "retrained Heatmaps"
+ }
+]

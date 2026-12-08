@@ -1,0 +1,458 @@
+[
+ {
+  "row_id": "C119",
+  "is_auc": null,
+  "context": "training",
+  "reason": "Model 2 AUC in training set"
+ },
+ {
+  "row_id": "C138",
+  "is_auc": null,
+  "context": "training",
+  "reason": "Model 1 AUC in training set"
+ },
+ {
+  "row_id": "D104",
+  "is_auc": "no",
+  "context": null,
+  "reason": "PR AUC, not ROC AUC"
+ },
+ {
+  "row_id": "C109",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Temporally separate holdout test set (2022)"
+ },
+ {
+  "row_id": "D058",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "Lower endpoint of range of cross-validation fold AUCs"
+ },
+ {
+  "row_id": "D059",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "Upper endpoint of range of cross-validation fold AUCs"
+ },
+ {
+  "row_id": "D074",
+  "is_auc": "no",
+  "context": null,
+  "reason": "95% CI bound"
+ },
+ {
+  "row_id": "D075",
+  "is_auc": "no",
+  "context": null,
+  "reason": "95% CI bound"
+ },
+ {
+  "row_id": "D076",
+  "is_auc": "no",
+  "context": null,
+  "reason": "95% CI bound"
+ },
+ {
+  "row_id": "D077",
+  "is_auc": "no",
+  "context": null,
+  "reason": "95% CI bound"
+ },
+ {
+  "row_id": "C058",
+  "is_auc": null,
+  "context": "training",
+  "reason": "Discrimination in development cohort of the calculator"
+ },
+ {
+  "row_id": "C027",
+  "is_auc": null,
+  "context": "training",
+  "reason": "CT-PCI AUC in training set"
+ },
+ {
+  "row_id": "C199",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Test group from same cohort 1"
+ },
+ {
+  "row_id": "D042",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Sensitivity value, not AUC"
+ },
+ {
+  "row_id": "C088",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Testing set 2, temporally later cohort"
+ },
+ {
+  "row_id": "C124",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Testing set 2, temporally later cohort"
+ },
+ {
+  "row_id": "C139",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Testing set 2, temporally later cohort"
+ },
+ {
+  "row_id": "C188",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Testing set 2, temporally later cohort"
+ },
+ {
+  "row_id": "C194",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Testing set 2, temporally later cohort"
+ },
+ {
+  "row_id": "C035",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Lower end of internal test AUC range"
+ },
+ {
+  "row_id": "C209",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "Upper end of internal test AUC range"
+ },
+ {
+  "row_id": "D014",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Area under ROC curve for Firsching classification"
+ },
+ {
+  "row_id": "D015",
+  "is_auc": "yes",
+  "context": "unspecified",
+  "reason": "Area under ROC curve for Gentry classification"
+ },
+ {
+  "row_id": "D069",
+  "is_auc": "yes",
+  "context": "external",
+  "reason": "AUC 0*877 (decimal symbol) external testing"
+ },
+ {
+  "row_id": "D070",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "AUC 0*894 cross-validation"
+ },
+ {
+  "row_id": "D071",
+  "is_auc": "yes",
+  "context": "internal",
+  "reason": "AUC 0*907 cross-validation"
+ },
+ {
+  "row_id": "D072",
+  "is_auc": "yes",
+  "context": "external",
+  "reason": "AUC 0*916 external testing"
+ },
+ {
+  "row_id": "C257",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Set (derivation or test) not stated for AUC"
+ },
+ {
+  "row_id": "C014",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Independent validation cohort from separate stroke centers"
+ },
+ {
+  "row_id": "C185",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Independent validation cohort from separate stroke centers"
+ },
+ {
+  "row_id": "C186",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Independent validation cohort from separate stroke centers"
+ },
+ {
+  "row_id": "C249",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Independent validation cohort from separate stroke centers"
+ },
+ {
+  "row_id": "C026",
+  "is_auc": null,
+  "context": "training",
+  "reason": "RAD AUC 0.93 on training set"
+ },
+ {
+  "row_id": "C079",
+  "is_auc": null,
+  "context": "external",
+  "reason": "RAD AUC 0.72 on external test cohort"
+ },
+ {
+  "row_id": "C125",
+  "is_auc": null,
+  "context": "internal",
+  "reason": "DL AUC 0.76 validation set (also external); first occurrence"
+ },
+ {
+  "row_id": "C142",
+  "is_auc": null,
+  "context": "training",
+  "reason": "DL AUC on training set"
+ },
+ {
+  "row_id": "C240",
+  "is_auc": null,
+  "context": "training",
+  "reason": "AUC 0.935 in training set"
+ },
+ {
+  "row_id": "C241",
+  "is_auc": null,
+  "context": "training",
+  "reason": "C-index in training set"
+ },
+ {
+  "row_id": "C080",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Single cohort, no validation split"
+ },
+ {
+  "row_id": "C128",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Single cohort, no validation split"
+ },
+ {
+  "row_id": "C158",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Single cohort, no validation split"
+ },
+ {
+  "row_id": "C093",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Temporally independent validation cohort"
+ },
+ {
+  "row_id": "C150",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Temporally independent validation cohort"
+ },
+ {
+  "row_id": "C247",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Temporally independent validation cohort"
+ },
+ {
+  "row_id": "C034",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Development dataset performance, evaluation split not described"
+ },
+ {
+  "row_id": "C238",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Development dataset performance, evaluation split not described"
+ },
+ {
+  "row_id": "C032",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C057",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C090",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C104",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C111",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C178",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Population study of growth standards, no validation split"
+ },
+ {
+  "row_id": "C028",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C042",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C061",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C069",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C200",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C203",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test dataset from separate institution"
+ },
+ {
+  "row_id": "C163",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test cohort from Center 2"
+ },
+ {
+  "row_id": "C147",
+  "is_auc": null,
+  "context": "external",
+  "reason": "Test cohort from other two centers"
+ },
+ {
+  "row_id": "D113",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Interaction beta coefficient, not AUC"
+ },
+ {
+  "row_id": "D114",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Change in AUC (Delta)"
+ },
+ {
+  "row_id": "D115",
+  "is_auc": "no",
+  "context": null,
+  "reason": "Beta coefficient for AUC improvement"
+ },
+ {
+  "row_id": "C072",
+  "is_auc": null,
+  "context": "external",
+  "reason": "External validation set"
+ },
+ {
+  "row_id": "C052",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C097",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C100",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C130",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C141",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C172",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C176",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C213",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C237",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "C252",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Validation cohort context unclear for AUROC comparison"
+ },
+ {
+  "row_id": "D065",
+  "is_auc": "no",
+  "context": null,
+  "reason": "95% CI bound"
+ },
+ {
+  "row_id": "C137",
+  "is_auc": null,
+  "context": "unspecified",
+  "reason": "Single cohort, no split"
+ }
+]

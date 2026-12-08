@@ -1,0 +1,956 @@
+[
+ {
+  "abstract_id": "G151",
+  "value_as_written": "0.8542",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "test set"
+ },
+ {
+  "abstract_id": "G152",
+  "value_as_written": "0.77",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LUS-sCPIS"
+ },
+ {
+  "abstract_id": "G152",
+  "value_as_written": "0.65",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "sCPIS"
+ },
+ {
+  "abstract_id": "G153",
+  "value_as_written": "79.84%",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "cross-validation"
+ },
+ {
+  "abstract_id": "G154",
+  "value_as_written": "0.694",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.80",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az single feature"
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.68",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az single feature"
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az single feature"
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.75",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az single feature"
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.84",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "combined four features"
+ },
+ {
+  "abstract_id": "G155",
+  "value_as_written": "0.83",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Az at threshold 0.64"
+ },
+ {
+  "abstract_id": "G156",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "GLS"
+ },
+ {
+  "abstract_id": "G156",
+  "value_as_written": "0.78",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "ESWS"
+ },
+ {
+  "abstract_id": "G157",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": null
+ },
+ {
+  "abstract_id": "G158",
+  "value_as_written": "0.97",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "LFS"
+ },
+ {
+  "abstract_id": "G159",
+  "value_as_written": "0.979",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "discovery cohort"
+ },
+ {
+  "abstract_id": "G159",
+  "value_as_written": "0.956",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "independent validation cohort"
+ },
+ {
+  "abstract_id": "G160",
+  "value_as_written": "0.872",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "SAR"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.843",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Node-RADS patient level"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.838",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "perigastric"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.813",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "extragastric"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.664",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "short-axis criteria"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.870",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "NR predictive model (logistic regression)"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.724",
+  "metric": "C-index",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "NR prognostic model"
+ },
+ {
+  "abstract_id": "G161",
+  "value_as_written": "0.739",
+  "metric": "C-index",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "pathological prognostic model"
+ },
+ {
+  "abstract_id": "G162",
+  "value_as_written": "0.78",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "radiomics-clinical-genomic iRCG"
+ },
+ {
+  "abstract_id": "G163",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": null
+ },
+ {
+  "abstract_id": "G164",
+  "value_as_written": "0.381",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G164",
+  "value_as_written": "0.400",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G164",
+  "value_as_written": "0.687",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G164",
+  "value_as_written": "0.984",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G165",
+  "value_as_written": "0.802",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "medium entropy"
+ },
+ {
+  "abstract_id": "G165",
+  "value_as_written": "0.855",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "texture + axial ratio"
+ },
+ {
+  "abstract_id": "G166",
+  "value_as_written": "0.89",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "pooled CEUS (meta-analysis)"
+ },
+ {
+  "abstract_id": "G166",
+  "value_as_written": "0.94",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "pooled HR-MRI (meta-analysis)"
+ },
+ {
+  "abstract_id": "G167",
+  "value_as_written": "99.36%",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G167",
+  "value_as_written": "98.59%",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "independent test set"
+ },
+ {
+  "abstract_id": "G168",
+  "value_as_written": "0.856",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "linear EUS"
+ },
+ {
+  "abstract_id": "G168",
+  "value_as_written": "0.651",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "radial EUS"
+ },
+ {
+  "abstract_id": "G169",
+  "value_as_written": "0.802",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G170",
+  "value_as_written": "0.69",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G171",
+  "value_as_written": "0.69",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G172",
+  "value_as_written": "0.84",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "clinical + CT model"
+ },
+ {
+  "abstract_id": "G173",
+  "value_as_written": "0.61",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "AUC>=0.61 lower bound of significant features"
+ },
+ {
+  "abstract_id": "G173",
+  "value_as_written": "0.56",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": true,
+  "notes": "AUC<=0.56 upper bound for KRAS"
+ },
+ {
+  "abstract_id": "G174",
+  "value_as_written": "0.56",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": ""
+ },
+ {
+  "abstract_id": "G175",
+  "value_as_written": "0.917",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "M1"
+ },
+ {
+  "abstract_id": "G175",
+  "value_as_written": "0.888",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "M2"
+ },
+ {
+  "abstract_id": "G176",
+  "value_as_written": "0.817",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "serum Klotho"
+ },
+ {
+  "abstract_id": "G176",
+  "value_as_written": "0.742",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "PBC expression"
+ },
+ {
+  "abstract_id": "G177",
+  "value_as_written": "0.91",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "validation set"
+ },
+ {
+  "abstract_id": "G177",
+  "value_as_written": "0.72",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "sequestered test set from same data"
+ },
+ {
+  "abstract_id": "G178",
+  "value_as_written": "0.845",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "ARDS"
+ },
+ {
+  "abstract_id": "G178",
+  "value_as_written": "0.727",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "intubation"
+ },
+ {
+  "abstract_id": "G179",
+  "value_as_written": "0.758",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "without pZVR"
+ },
+ {
+  "abstract_id": "G179",
+  "value_as_written": "0.927",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "pZVR + clinical"
+ },
+ {
+  "abstract_id": "G179",
+  "value_as_written": "0.750",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "low-grade subset without pZVR"
+ },
+ {
+  "abstract_id": "G179",
+  "value_as_written": "0.910",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "low-grade subset integrated"
+ },
+ {
+  "abstract_id": "G180",
+  "value_as_written": "0.951",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "cross-validated"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.759",
+  "metric": "AUC",
+  "context": "training",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "clinical model"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.787",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "clinical model"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.771",
+  "metric": "AUC",
+  "context": "external",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "clinical model temporal test"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.894",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "radiomics"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.811",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "radiomics"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.806",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "radiomics temporal test"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.924",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "clinical-radiomics"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.851",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "clinical-radiomics"
+ },
+ {
+  "abstract_id": "G181",
+  "value_as_written": "0.878",
+  "metric": "AUC",
+  "context": "external",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "clinical-radiomics temporal test"
+ },
+ {
+  "abstract_id": "G182",
+  "value_as_written": "0.942",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "CRP"
+ },
+ {
+  "abstract_id": "G183",
+  "value_as_written": "0.5",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "left kidney"
+ },
+ {
+  "abstract_id": "G183",
+  "value_as_written": "0.39",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "right kidney"
+ },
+ {
+  "abstract_id": "G183",
+  "value_as_written": "0.7",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "fibrosis >50%"
+ },
+ {
+  "abstract_id": "G184",
+  "value_as_written": "0.843",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "onset"
+ },
+ {
+  "abstract_id": "G184",
+  "value_as_written": "0.765",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "deterioration"
+ },
+ {
+  "abstract_id": "G185",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": null
+ },
+ {
+  "abstract_id": "G186",
+  "value_as_written": "0.87",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "baseline PSMA PET"
+ },
+ {
+  "abstract_id": "G186",
+  "value_as_written": "0.77",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "preoperative PSMA PET (compared timepoint)"
+ },
+ {
+  "abstract_id": "G187",
+  "value_as_written": "0.903",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "testing cohort"
+ },
+ {
+  "abstract_id": "G187",
+  "value_as_written": "0.85",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "independent validation cohort"
+ },
+ {
+  "abstract_id": "G188",
+  "value_as_written": "0.62",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "BI-RADS index test"
+ },
+ {
+  "abstract_id": "G189",
+  "value_as_written": "0.905",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "nomogram of imaging predictors"
+ },
+ {
+  "abstract_id": "G189",
+  "value_as_written": "0.829",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "internal validation"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.94",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "QFR overall"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.90",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "QFR intermediate"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.63",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "SPECT overall"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.61",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "SPECT intermediate"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.82",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "PET overall"
+ },
+ {
+  "abstract_id": "G190",
+  "value_as_written": "0.77",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "PET intermediate"
+ },
+ {
+  "abstract_id": "G191",
+  "value_as_written": "0.739",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "CE ratio"
+ },
+ {
+  "abstract_id": "G191",
+  "value_as_written": "0.676",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "fluid SI ratio"
+ },
+ {
+  "abstract_id": "G192",
+  "value_as_written": "0.879",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "Emean"
+ },
+ {
+  "abstract_id": "G193",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": null
+ },
+ {
+  "abstract_id": "G194",
+  "value_as_written": "0.67",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "CNN"
+ },
+ {
+  "abstract_id": "G194",
+  "value_as_written": "0.74",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "LR + CNN probabilities"
+ },
+ {
+  "abstract_id": "G194",
+  "value_as_written": "0.72",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "LR without CNN"
+ },
+ {
+  "abstract_id": "G195",
+  "value_as_written": "89%",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "pennation angle"
+ },
+ {
+  "abstract_id": "G196",
+  "value_as_written": "0.943",
+  "metric": "AUC",
+  "context": "training",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "integrated model"
+ },
+ {
+  "abstract_id": "G196",
+  "value_as_written": "0.938",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "integrated model validation"
+ },
+ {
+  "abstract_id": "G197",
+  "value_as_written": "NONE",
+  "metric": null,
+  "context": null,
+  "role": null,
+  "range_endpoint": null,
+  "notes": null
+ },
+ {
+  "abstract_id": "G198",
+  "value_as_written": "0.765",
+  "metric": "AUC",
+  "context": "training",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "development"
+ },
+ {
+  "abstract_id": "G198",
+  "value_as_written": "0.653",
+  "metric": "AUC",
+  "context": "external",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "external validation"
+ },
+ {
+  "abstract_id": "G199",
+  "value_as_written": "0.64",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "combined",
+  "range_endpoint": false,
+  "notes": "with slow GV (order ambiguous)"
+ },
+ {
+  "abstract_id": "G199",
+  "value_as_written": "0.64",
+  "metric": "AUC",
+  "context": "unspecified",
+  "role": "comparator",
+  "range_endpoint": false,
+  "notes": "without slow GV (order ambiguous)"
+ },
+ {
+  "abstract_id": "G200",
+  "value_as_written": "0.881",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "1-year, cross-validation"
+ },
+ {
+  "abstract_id": "G200",
+  "value_as_written": "0.862",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "3-year"
+ },
+ {
+  "abstract_id": "G200",
+  "value_as_written": "0.905",
+  "metric": "AUC",
+  "context": "internal",
+  "role": "proposed",
+  "range_endpoint": false,
+  "notes": "5-year"
+ }
+]
