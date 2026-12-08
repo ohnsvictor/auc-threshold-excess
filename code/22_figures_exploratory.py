@@ -1,4 +1,4 @@
-"""Exploratory figures (post hoc): threshold scan, subgroup heat map, last digit.
+"""Exploratory figures (post hoc): Figure 5 (threshold scan), Figure 6 (subgroup heat map), Figure S1 (last digit).
 
   python 22_figures_exploratory.py sim|real
 """
@@ -30,16 +30,16 @@ def scan():
         x = d[d.group == g]
         for thr, col, ms in [(False, GRAY, 3.2), (True, RED, 4.6)]:
             k = x[x.threshold == thr]
-            ax.errorbar(k.cut, k.estimate, yerr=[k.estimate - k.lo, k.hi - k.estimate], fmt="o", color=col, ms=ms, lw=0.9, capsize=0)
+            ax.errorbar(k.cut, k.estimate, yerr=[k.estimate - k.lo, k.hi - k.estimate], fmt="s", color=col, ms=ms, lw=0.9, capsize=0)
         ax.axhline(1, color="black", lw=0.8, ls="--")
         ax.set_yscale("log"); ax.set_ylim(*lim); ticks = [t_ for t_ in [0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5] if lim[0] <= t_ <= lim[1]]
         ax.set_yticks(ticks); ax.set_yticklabels([f"{v:g}" for v in ticks]); ax.yaxis.set_minor_locator(mpl.ticker.NullLocator())
         ax.set_xlim(0.585, 0.965); ax.set_xticks([0.6, 0.7, 0.8, 0.9]); ax.set_box_aspect(1)
         ax.set_xlabel("Cut point tested"); ax.set_ylabel("Step ratio (just above / just below)")
         ax.set_title(f"{t} (n = {int(x['values'].iloc[0]):,})", fontsize=8, fontweight="bold"); letter(ax, L)
-    axes[0, 0].legend(handles=[Line2D([], [], color=RED, marker="o", ms=4.6, lw=0.9, label="Threshold (0.70, 0.80, 0.90)"),
-                               Line2D([], [], color=GRAY, marker="o", ms=3.2, lw=0.9, label="Other cut points")], loc="upper right", fontsize=7.5)
-    fig.tight_layout(w_pad=1.5, h_pad=1.5); save(fig, "FigureE1_threshold_scan")
+    fig.legend(handles=[Line2D([], [], color=RED, marker="s", ms=4.6, lw=0.9, label="Threshold (0.70, 0.80, 0.90)"),
+                        Line2D([], [], color=GRAY, marker="s", ms=3.2, lw=0.9, label="Other cut points")], loc="lower center", ncol=2, fontsize=7.5)
+    fig.tight_layout(rect=(0, 0.035, 1, 1), w_pad=1.5, h_pad=1.5); save(fig, "Figure5")
 
 def heat():
     d = pd.read_csv(EXP / "subgroup_steps.csv")
@@ -66,7 +66,7 @@ def heat():
     for s in ax.spines.values(): s.set_visible(False)
     cb = fig.colorbar(mpl.cm.ScalarMappable(norm=norm, cmap=cmap), ax=ax, orientation="horizontal", fraction=0.025, pad=0.02, ticks=[0.6, 0.8, 1, 1.2, 1.4, 1.6])
     cb.set_label("Step ratio (just above / just below)"); cb.outline.set_linewidth(0.5)
-    fig.tight_layout(); save(fig, "FigureE2_subgroups")
+    fig.tight_layout(); save(fig, "Figure6")
 
 def digits():
     d = pd.read_csv(EXP / "last_digit.csv")
@@ -78,7 +78,7 @@ def digits():
         ax.axhline(10, color="black", lw=0.8, ls="--"); ax.set_xticks(range(10)); ax.set_ylim(0, 12.5); ax.set_box_aspect(1)
         ax.set_xlabel("Last digit of the reported AUC"); ax.set_ylabel("Values (%)")
         ax.set_title(f"{'Imaging AI' if g == 'Imaging AI' else 'Imaging without AI'}, {k} decimals (n = {int(x.N.sum()):,})", fontsize=8, fontweight="bold"); letter(ax, L)
-    fig.tight_layout(w_pad=1.5, h_pad=1.5); save(fig, "FigureE3_last_digit")
+    fig.tight_layout(w_pad=1.5, h_pad=1.5); save(fig, "FigureS1")
 
 for f in (scan, heat, digits):
     f(); print(f.__name__, "ok")
