@@ -52,7 +52,7 @@ def figure2():
         ax.yaxis.set_major_formatter(mpl.ticker.FuncFormatter(lambda v, _: f"{int(v):,}"))
         letter(ax, L)
     axes[0, 0].legend(handles=[Patch(color=LIGHT, label="Observed"), Patch(color=RED, label="Observed, bin just above a threshold"),
-                               Line2D([], [], color=NAVY, lw=1.2, label="Expected (95% CI)")], loc="upper left", fontsize=7, handlelength=1.4)
+                               Line2D([], [], color=NAVY, lw=1.2, label="Expected (95% CI)")], loc="upper left", bbox_to_anchor=(0.0, 0.62), fontsize=7, handlelength=1.4)
     fig.tight_layout(w_pad=1.5, h_pad=1.5); save(fig, "Figure2")
 
 # ---- Figure 3: excess and deficit ratios ------------------------------------------------------
