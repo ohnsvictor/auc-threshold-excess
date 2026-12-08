@@ -260,6 +260,27 @@ for g in disp.group.unique():
         rows.append(["   " + t, n_(a[0]), f"{n_(a[1])}, {n_(a[2])}".replace("-", MINUS), n_(b[0]).replace("-", MINUS), f"{n_(b[1])}, {n_(b[2])}".replace("-", MINUS)])
 T["S_disp"] = rows
 
+# rounding (post hoc): position of three-decimal values within the 0.01 bin, and counts in 0.005 intervals
+ru = pd.read_csv(EXP / "rounding_upper_half.csv"); rh = pd.read_csv(EXP / "rounding_half_bin_counts.csv")
+N["round"] = {f"{r.group}|{r.stat}": [r.estimate, r.lo, r.hi] for r in ru.itertuples()}
+N["round_n"] = {f"{r.group}|{r.stat[-2:]}": int(r.values) for r in ru.itertuples() if r.stat.startswith("share_")}
+N["half"] = {f"{r.group}|{r.threshold:.2f}|{r.lower:.3f}": int(r.values) for r in rh.itertuples()}
+p1 = lambda x: f"{round(100 * x + (1e-9 if x >= 0 else -1e-9), 1):.1f}".replace("-", MINUS)
+rows = []
+for g in ("Imaging AI", "Control"):
+    o = N["round"][f"{g}|other"]
+    rows.append([g.replace("Control", "Imaging without AI (control)"), "", "", "", ""])
+    for b in ("69", "79", "89"):
+        sh, d = N["round"][f"{g}|share_{b}"], N["round"][f"{g}|diff_{b}"]
+        rows.append([f"   0.{b}0{DASH}0.{b}9", n_(N["round_n"][f"{g}|{b}"]), f"{p1(sh[0])} ({p1(sh[1])}, {p1(sh[2])})", f"{p1(o[0])} ({p1(o[1])}, {p1(o[2])})", f"{p1(d[0])} ({p1(d[1])}, {p1(d[2])})"])
+T["S_round"] = rows
+rows = []
+for g in ("Imaging AI", "Control"):
+    rows.append([g.replace("Control", "Imaging without AI (control)")] + [""] * 8)
+    for t in (0.70, 0.80, 0.90):
+        rows.append([f"   {t:.2f}"] + [n_(N["half"][f"{g}|{t:.2f}|{t + k * 0.005:.3f}"]) for k in range(-4, 4)])
+T["S_half"] = rows
+
 # quantile regression
 tl = {"logn": "No. of patients (per 10-fold increase)", "ctxtraining": "Training or development (vs not stated)", "ctxinternal": "Internal validation (vs not stated)",
       "ctxexternal": "External validation (vs not stated)", "methoddeep_learning": "Deep learning (vs other machine learning)",
@@ -306,7 +327,8 @@ names = {"T1": "Table1_corpus_characteristics", "T2": "Table2_excess_deficit_rat
          "S_sim": "TableS3_simulation", "S_error": "TableS5_extraction_error_by_bin", "S_caliper": "TableS6_caliper", "S_period": "TableS7_period_role",
          "S_sens": "TableS8_sensitivity", "S_dec": "TableS9_excess_by_decimals", "S_onedec": "TableS10_one_decimal_values",
          "S_quant": "TableS11_quantile_regression", "S_logit": "TableS12_logistic_model", "S_cit": "TableS13_citations",
-         "S_scan": "TableS14_threshold_scan", "S_scan_full": "TableS15_threshold_scan_all_cut_points", "S_disp": "TableS16_expected_minus_observed"}
+         "S_scan": "TableS14_threshold_scan", "S_scan_full": "TableS15_threshold_scan_all_cut_points", "S_disp": "TableS16_expected_minus_observed",
+         "S_round": "TableS17_rounding_upper_half", "S_half": "TableS18_counts_half_bins"}
 for old in TAB.glob("Table*.csv"): old.unlink()
 for k, name in names.items():
     pd.DataFrame([[c.strip() if i else c for i, c in enumerate(r)] for r in T[k]], columns=HEAD.get(k)).to_csv(TAB / f"{name}.csv", index=False, header=k in HEAD, encoding="utf-8-sig")

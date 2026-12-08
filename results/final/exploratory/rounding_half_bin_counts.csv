@@ -1,0 +1,49 @@
+group,threshold,lower,upper,side,values
+Imaging AI,0.7,0.68,0.685,below,211
+Imaging AI,0.7,0.685,0.69,below,248
+Imaging AI,0.7,0.69,0.695,below,230
+Imaging AI,0.7,0.695,0.7,below,243
+Imaging AI,0.7,0.7,0.705,above,337
+Imaging AI,0.7,0.705,0.71,above,342
+Imaging AI,0.7,0.71,0.715,above,368
+Imaging AI,0.7,0.715,0.72,above,387
+Imaging AI,0.8,0.78,0.785,below,511
+Imaging AI,0.8,0.785,0.79,below,579
+Imaging AI,0.8,0.79,0.795,below,643
+Imaging AI,0.8,0.795,0.8,below,583
+Imaging AI,0.8,0.8,0.805,above,758
+Imaging AI,0.8,0.805,0.81,above,763
+Imaging AI,0.8,0.81,0.815,above,800
+Imaging AI,0.8,0.815,0.82,above,794
+Imaging AI,0.9,0.88,0.885,below,826
+Imaging AI,0.9,0.885,0.89,below,806
+Imaging AI,0.9,0.89,0.895,below,788
+Imaging AI,0.9,0.895,0.9,below,784
+Imaging AI,0.9,0.9,0.905,above,809
+Imaging AI,0.9,0.905,0.91,above,775
+Imaging AI,0.9,0.91,0.915,above,797
+Imaging AI,0.9,0.915,0.92,above,778
+Control,0.7,0.68,0.685,below,464
+Control,0.7,0.685,0.69,below,474
+Control,0.7,0.69,0.695,below,459
+Control,0.7,0.695,0.7,below,491
+Control,0.7,0.7,0.705,above,684
+Control,0.7,0.705,0.71,above,653
+Control,0.7,0.71,0.715,above,635
+Control,0.7,0.715,0.72,above,671
+Control,0.8,0.78,0.785,below,833
+Control,0.8,0.785,0.79,below,823
+Control,0.8,0.79,0.795,below,863
+Control,0.8,0.795,0.8,below,822
+Control,0.8,0.8,0.805,above,931
+Control,0.8,0.805,0.81,above,940
+Control,0.8,0.81,0.815,above,960
+Control,0.8,0.815,0.82,above,998
+Control,0.9,0.88,0.885,below,931
+Control,0.9,0.885,0.89,below,850
+Control,0.9,0.89,0.895,below,901
+Control,0.9,0.895,0.9,below,839
+Control,0.9,0.9,0.905,above,948
+Control,0.9,0.905,0.91,above,885
+Control,0.9,0.91,0.915,above,821
+Control,0.9,0.915,0.92,above,842
