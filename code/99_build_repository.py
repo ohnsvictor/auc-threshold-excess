@@ -27,6 +27,8 @@ for f in sorted((ROOT / "Analise").glob("*.py")):
         txt = re.sub(r'"/private/tmp/[^"]*/(\w+)/out"', r'"llm_out/\1"', txt)
     (OUT / "code" / f.name).write_text(txt)
 shutil.copy(ROOT / "Dados" / "extractor_hashes.txt", OUT / "code")
+shutil.copytree(ROOT / "Analise" / "R", OUT / "code" / "R")
+shutil.copy(ROOT / "Analise" / "run_analysis.sh", OUT / "code")
 
 # prompts (fixed text; only file paths differed between batches)
 if SCR:
@@ -64,7 +66,7 @@ for r in rounds:
 for c in ["ai", "ctrl"]:
     d = pd.read_parquet(ROOT / "Dados" / f"recs_{c}.parquet", columns=["pmid", "year", "excl"])
     (OUT / "data" / "corpus").mkdir(exist_ok=True)
-    d.to_csv(OUT / "data" / "corpus" / f"pmids_{c}.csv.gz", index=False)
+    d.to_csv(OUT / "data" / "corpus" / f"pmids_{c}.csv.gz", index=False, compression={"method": "gzip", "mtime": 0})
     if WITH_VALUES:
         v = pd.read_parquet(ROOT / "Dados" / f"aucs_{c}.parquet")
         v[[k for k in v.columns if k not in TEXT_COLS]].to_csv(
@@ -86,6 +88,12 @@ for f in sorted((ROOT / "Validacao").glob("Audit_Adjudication*.xlsx")):
 
 for f in (ROOT / "Resultados").glob("validation_metrics*.json"):
     shutil.copy(f, OUT / "results")
+if (ROOT / "Resultados" / "sim" / "power_summary.csv").exists():      # simulation only, no real values
+    (OUT / "results" / "simulation").mkdir()
+    for n in ["power_summary.csv", "power_replicates.csv"]:
+        shutil.copy(ROOT / "Resultados" / "sim" / n, OUT / "results" / "simulation")
+if WITH_VALUES and (ROOT / "Resultados" / "final").exists():
+    shutil.copytree(ROOT / "Resultados" / "final", OUT / "results" / "final")
 shutil.copy(ROOT / "OSF_Preregistration_AUC.md", OUT / "docs")
 
 # manifest with hashes
