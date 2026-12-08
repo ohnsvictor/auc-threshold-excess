@@ -43,7 +43,7 @@ def scan():
 
 def heat():
     d = pd.read_csv(EXP / "subgroup_steps.csv")
-    nice = {"classical_ml": "Classical machine learning", "deep_learning": "Deep learning", "radiomics": "Radiomics", "proposed": "Proposed model",
+    nice = {"classical_ml": "Other machine learning", "neuro": "Neurologic", "ultrasound": "US", "2 decimals": "Two decimals", "3 or more decimals": "Three or more decimals", "deep_learning": "Deep learning", "radiomics": "Radiomics", "proposed": "Proposed model",
             "combined": "Combined model", "comparator": "Comparator", "head_neck": "Head and neck", "gynecologic_obstetric": "Gynecologic and obstetric",
             "PET_nuclear": "PET or nuclear", "none": "No method term", "unspecified": "Not stated", "multiple": "More than one"}
     d["label"] = d.level.map(lambda s: nice.get(s, s[0].upper() + s[1:])).str.replace("-", "–")
