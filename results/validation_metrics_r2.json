@@ -1,0 +1,311 @@
+{
+ "counts": {
+  "all_values|ai": {
+   "tpA": 859,
+   "fpA": 47,
+   "fnA": 62,
+   "tpB": 919,
+   "fpB": 2,
+   "fnB": 2
+  },
+  "all_values|ctrl": {
+   "tpA": 182,
+   "fpA": 18,
+   "fnA": 13,
+   "tpB": 195,
+   "fpB": 1,
+   "fnB": 0
+  },
+  "analysis_range_0.50-0.999|ai": {
+   "tpA": 848,
+   "fpA": 23,
+   "fnA": 59,
+   "tpB": 905,
+   "fpB": 2,
+   "fnB": 2
+  },
+  "analysis_range_0.50-0.999|ctrl": {
+   "tpA": 180,
+   "fpA": 13,
+   "fnA": 13,
+   "tpB": 193,
+   "fpB": 1,
+   "fnB": 0
+  }
+ },
+ "metrics": {
+  "all_values|ai|weighted": {
+   "A_precision": [
+    0.9577,
+    [
+     0.9308,
+     0.9804
+    ]
+   ],
+   "A_recall": [
+    0.9256,
+    [
+     0.8805,
+     0.9669
+    ]
+   ],
+   "B_precision": [
+    0.9979,
+    [
+     0.9933,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    0.9936,
+    [
+     0.9793,
+     1.0
+    ]
+   ]
+  },
+  "all_values|ai|unweighted": {
+   "A_precision": [
+    0.9481,
+    [
+     0.925,
+     0.9688
+    ]
+   ],
+   "A_recall": [
+    0.9327,
+    [
+     0.9032,
+     0.9594
+    ]
+   ],
+   "B_precision": [
+    0.9978,
+    [
+     0.9943,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    0.9978,
+    [
+     0.9932,
+     1.0
+    ]
+   ]
+  },
+  "all_values|ctrl|unweighted": {
+   "A_precision": [
+    0.91,
+    [
+     0.815,
+     0.9791
+    ]
+   ],
+   "A_recall": [
+    0.9333,
+    [
+     0.8791,
+     0.9767
+    ]
+   ],
+   "B_precision": [
+    0.9949,
+    [
+     0.9826,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "analysis_range_0.50-0.999|ai|weighted": {
+   "A_precision": [
+    0.9882,
+    [
+     0.9782,
+     0.9963
+    ]
+   ],
+   "A_recall": [
+    0.93,
+    [
+     0.8836,
+     0.9711
+    ]
+   ],
+   "B_precision": [
+    0.9978,
+    [
+     0.9931,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    0.9934,
+    [
+     0.9786,
+     1.0
+    ]
+   ]
+  },
+  "analysis_range_0.50-0.999|ai|unweighted": {
+   "A_precision": [
+    0.9736,
+    [
+     0.9586,
+     0.9876
+    ]
+   ],
+   "A_recall": [
+    0.935,
+    [
+     0.9056,
+     0.9607
+    ]
+   ],
+   "B_precision": [
+    0.9978,
+    [
+     0.9943,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    0.9978,
+    [
+     0.9931,
+     1.0
+    ]
+   ]
+  },
+  "analysis_range_0.50-0.999|ctrl|unweighted": {
+   "A_precision": [
+    0.9326,
+    [
+     0.84,
+     0.9947
+    ]
+   ],
+   "A_recall": [
+    0.9326,
+    [
+     0.8774,
+     0.9763
+    ]
+   ],
+   "B_precision": [
+    0.9948,
+    [
+     0.9822,
+     1.0
+    ]
+   ],
+   "B_recall": [
+    1.0,
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "context|ai": {
+   "n": 859,
+   "accuracy_A": 0.7171,
+   "kappa_A": 0.6087,
+   "confusion_A": {
+    "external": {
+     "external": 151,
+     "internal": 40,
+     "training": 8,
+     "unspecified": 31
+    },
+    "internal": {
+     "external": 40,
+     "internal": 210,
+     "training": 4,
+     "unspecified": 47
+    },
+    "training": {
+     "external": 7,
+     "internal": 3,
+     "training": 74,
+     "unspecified": 10
+    },
+    "unspecified": {
+     "external": 28,
+     "internal": 14,
+     "training": 11,
+     "unspecified": 181
+    }
+   }
+  },
+  "context|ai|by_source": {
+   "sentence": {
+    "n": 730,
+    "accuracy_A": 0.7616
+   },
+   "abstract": {
+    "n": 129,
+    "accuracy_A": 0.4651
+   }
+  },
+  "context|ai|sentence_only": {
+   "accuracy_A": 0.6915,
+   "kappa_A": 0.5745
+  },
+  "context|ctrl": {
+   "n": 182,
+   "accuracy_A": 0.9451,
+   "kappa_A": 0.7232,
+   "confusion_A": {
+    "external": {
+     "external": 0,
+     "internal": 0,
+     "training": 1,
+     "unspecified": 6
+    },
+    "internal": {
+     "external": 0,
+     "internal": 11,
+     "training": 0,
+     "unspecified": 0
+    },
+    "training": {
+     "external": 1,
+     "internal": 1,
+     "training": 2,
+     "unspecified": 1
+    },
+    "unspecified": {
+     "external": 0,
+     "internal": 0,
+     "training": 0,
+     "unspecified": 159
+    }
+   }
+  },
+  "context|ctrl|by_source": {
+   "sentence": {
+    "n": 175,
+    "accuracy_A": 0.9429
+   },
+   "abstract": {
+    "n": 7,
+    "accuracy_A": 1.0
+   }
+  },
+  "context|ctrl|sentence_only": {
+   "accuracy_A": 0.9066,
+   "kappa_A": 0.4415
+  },
+  "context|ai|B": {
+   "accuracy_B": 0.9771
+  }
+ }
+}
