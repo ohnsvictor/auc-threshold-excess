@@ -3,7 +3,7 @@
 Outputs (Dados/):
   aucs_<corpus>.parquet     one row per extracted AUC value
   recs_<corpus>.parquet     one row per record with covariates and exclusion reason
-No distributional summaries are printed here (analysis is locked until preregistration).
+No distributional summaries are printed here (analysis is locked until the protocol is publicly deposited).
 """
 import os, re, sys
 import pandas as pd

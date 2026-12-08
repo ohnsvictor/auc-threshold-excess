@@ -1,5 +1,5 @@
 # Simulated data with the same columns as the real analysis files.
-# Used to test the analysis code and to estimate power BEFORE registration,
+# Used to test the analysis code and to estimate power BEFORE the protocol was deposited,
 # so that no real AUC distribution is seen. Nothing here uses real values.
 #
 # Rscript sim_data.R [hack]     hack = scale of the planted excess (1 = default, 0 = null)

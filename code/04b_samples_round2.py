@@ -1,4 +1,4 @@
-"""Round 2 samples (the round-1 validation did not meet the precision criterion; see OSF preregistration).
+"""Round 2 samples (the round-1 validation did not meet the precision criterion; see the protocol).
 
 Development sample 2 (rule revision only): 200 AI-corpus records stratified by period x external-validation terms
   + 50 control records stratified by period, seed 2031, disjoint from development sample 1 and validation sample 1.

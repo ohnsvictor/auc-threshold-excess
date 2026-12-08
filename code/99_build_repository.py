@@ -3,7 +3,7 @@
 No abstract text, title or sentence is exported: PubMed abstracts are publisher
 copyright, so samples are released as PMIDs and can be re-fetched with 01_download.py.
 The corpus-wide extracted AUC values (aucs_*.parquet) are NOT exported here: they are
-released only after the OSF registration (flag --with-values).
+released only after the protocol is publicly deposited (flag --with-values).
 """
 import sys, re, json, shutil, hashlib, glob, os
 from pathlib import Path
@@ -94,7 +94,7 @@ if (ROOT / "Resultados" / "sim" / "power_summary.csv").exists():      # simulati
         shutil.copy(ROOT / "Resultados" / "sim" / n, OUT / "results" / "simulation")
 if WITH_VALUES and (ROOT / "Resultados" / "final").exists():
     shutil.copytree(ROOT / "Resultados" / "final", OUT / "results" / "final")
-shutil.copy(ROOT / "OSF_Preregistration_AUC.md", OUT / "docs")
+shutil.copy(ROOT / "Protocol_AUC.md", OUT / "docs")
 
 # manifest with hashes
 lines = []

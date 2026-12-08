@@ -1,4 +1,4 @@
-# Sensitivity analyses 1-9 of the preregistration, plus context with abstract-level inference.
+# Sensitivity analyses 1-9 of the protocol, plus context with abstract-level inference.
 # Rscript 12_sensitivity.R sim|real
 .dir <- dirname(sub("--file=", "", grep("--file=", commandArgs(FALSE), value = TRUE)[1]))
 source(file.path(.dir, "functions.R"))

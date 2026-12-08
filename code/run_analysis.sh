@@ -1,6 +1,6 @@
 #!/bin/sh
 # Full analysis, in order. Usage: sh run_analysis.sh sim|real
-# "real" is refused until Dados/OSF_REGISTRATION.txt exists (see R/functions.R).
+# "real" is refused until Dados/PROTOCOL_DEPOSIT.txt exists (see R/functions.R).
 set -e
 MODE=${1:-sim}
 RS=${RSCRIPT:-Rscript}; PY=${PYTHON:-python3}

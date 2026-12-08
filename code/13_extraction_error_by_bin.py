@@ -3,15 +3,15 @@
 Uses validation round 5 (frozen extractor v5). For values in the analysis range, precision and
 recall of the extractor are tabulated for the bins just above a threshold, just below, and elsewhere.
 If errors are not concentrated at the thresholds, extraction error cannot produce the excess.
-Locked until registration, like the R scripts.
+Locked until the protocol is deposited, like the R scripts.
 """
 import sys
 from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-if not (ROOT / "Dados" / "OSF_REGISTRATION.txt").exists():
-    sys.exit("Locked until the study is registered (Dados/OSF_REGISTRATION.txt).")
+if not (ROOT / "Dados" / "PROTOCOL_DEPOSIT.txt").exists():
+    sys.exit("Locked until the protocol is publicly deposited (Dados/PROTOCOL_DEPOSIT.txt).")
 c = pd.read_parquet(ROOT / "Dados" / "compare_long_r5.parquet")
 ref = pd.read_parquet(ROOT / "Dados" / "reference_standard_r5.parquet")
 rows = pd.concat([ref.assign(kind=ref.status.map({"agreed": "TP", "llm_only": "FN"}))[["corpus", "value", "kind"]],

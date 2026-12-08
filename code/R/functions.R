@@ -1,5 +1,5 @@
 # Core functions: binning, expected distribution, excess ratios, cluster bootstrap.
-# Every specification here follows section 5 of the preregistration.
+# Every specification here follows section 5 of the protocol.
 suppressPackageStartupMessages({
   library(splines); library(data.table); library(Matrix)
 })
@@ -16,8 +16,8 @@ get_mode <- function() {
   mode <- if (length(a)) a[1] else "sim"
   stopifnot(mode %in% c("sim", "real"))
   root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(FALSE), value = TRUE)[1])), "..", ".."))
-  if (mode == "real" && !file.exists(file.path(root, "Dados", "OSF_REGISTRATION.txt")))
-    stop("Real data are locked until the study is registered: create Dados/OSF_REGISTRATION.txt with the registration URL and date.")
+  if (mode == "real" && !file.exists(file.path(root, "Dados", "PROTOCOL_DEPOSIT.txt")))
+    stop("Real data are locked until the protocol is publicly deposited: create Dados/PROTOCOL_DEPOSIT.txt with the commit, URL and date.")
   list(mode = mode, root = root,
        data = file.path(root, "Dados", if (mode == "sim") "sim" else "analysis"),
        out  = file.path(root, "Resultados", if (mode == "sim") "sim" else "final"))
@@ -58,9 +58,9 @@ sel_below <- function(grid, t) grid$lo >= t - 0.01 - 1e-9 & grid$lo < t - 1e-9
 # ---- expected distribution ---------------------------------------------------
 # PRIMARY model: local quadratic Poisson regression of bin counts on bin midpoint,
 # fitted separately around each threshold (bins within +/-0.07), leaving out the 10
-# threshold and placebo bins, which are then predicted. Chosen by simulation before
-# registration: a single global spline gave false excess where the distribution bends
-# (see sim_power.R and the preregistration).
+# threshold and placebo bins, which are then predicted. Chosen by simulation before the protocol
+# was deposited: a single global spline gave false excess where the distribution bends
+# (see sim_power.R and the protocol).
 MODEL_PRIMARY <- list(type = "local", h = 0.07, deg = 2)
 
 local_expected <- function(cnt, grid, c0, h = 0.07, deg = 2, excl = grid$excl) {
