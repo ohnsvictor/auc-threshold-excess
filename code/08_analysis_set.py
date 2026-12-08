@@ -21,7 +21,8 @@ for c in ("ai", "ctrl"):
                          "retracted", "mass_retraction_journal"]], on="pmid", how="inner")
     d = d.merge(cov[["pmid", "region", "radiology_journal"]], on="pmid", how="left").merge(ic, on="pmid", how="left")
     d["corpus"] = c
-    roc = d.metric == "roc"; dec = d.decimals >= 2; rng = (d.value >= 0.50) & (d.value <= 0.999)
+    roc = d.metric == "roc"; dec = d.decimals >= 2; d["value"] = d.value.round(6)                      # removes floating-point noise from percentages (99.9% -> 0.999)
+    rng = (d.value >= 0.50) & (d.value <= 0.999)
     final = d[roc & dec & rng]
     flow[c] = {
         "records_retrieved": int(len(recs)),
