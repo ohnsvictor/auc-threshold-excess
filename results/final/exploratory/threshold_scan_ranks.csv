@@ -1,0 +1,13 @@
+group,cut,estimate,rank_from_top,n_cuts
+"Imaging AI, all values",0.7,1.23849072516289,1,36
+"Imaging AI, all values",0.8,1.13254041892042,3,36
+"Imaging AI, all values",0.9,0.99225867162928,22,36
+"Imaging AI, three or more decimals",0.7,1.31151325281581,1,36
+"Imaging AI, three or more decimals",0.8,1.18191824760084,2,36
+"Imaging AI, three or more decimals",0.9,1.04157221349808,7,36
+"Control, all values",0.7,1.18220251365466,1,36
+"Control, all values",0.8,1.04956245333751,6,36
+"Control, all values",0.9,1.01110490040677,15,36
+"Control, three or more decimals",0.7,1.29078803177965,1,36
+"Control, three or more decimals",0.8,1.08267935685952,5,36
+"Control, three or more decimals",0.9,1.08760502542698,4,36
