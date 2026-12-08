@@ -1,12 +1,12 @@
-# Preregistration (OSF): Excess of reported AUC values at conventional thresholds in imaging artificial intelligence research: a meta-research study
+# Study protocol: Excess of reported AUC values at conventional thresholds in imaging artificial intelligence research: a meta-research study
 
-> Draft v2, 2026-12-07 (v1, 2026-12-05). Template: OSF Preregistration (secondary data). Items in **[brackets]** must be completed before submission to OSF.
+> Version 3, 2026-12-08 (v1, 2026-12-05; v2, 2026-12-07). This protocol and the analysis code were deposited in a public repository (https://github.com/ohnsvictor/auc-threshold-excess, tag `protocol-v1`) before the extracted AUC values were analysed. The study is not registered in a registry: the public commit is the time stamp. The structure follows the OSF template for secondary data.
 
 ## 1. Study information
 
-**Title.** Excess of reported area under the receiver operating characteristic curve values at conventional thresholds in imaging artificial intelligence research: a preregistered meta-research study.
+**Title.** Excess of reported area under the receiver operating characteristic curve values at conventional thresholds in imaging artificial intelligence research: a meta-research study.
 
-**Authors.** [names, affiliations, ORCID]
+**Authors.** Listed in the manuscript.
 
 **Background.** The AUC is often interpreted against the thresholds 0.70, 0.80 and 0.90. A study of 306,888 AUC values in PubMed abstracts across all of medicine found excesses just above these thresholds and shortfalls just below them (White et al., BMC Med 2023;21:339). That study did not separate the validation setting, specialty or model type. Imaging artificial intelligence (AI) is the largest single source of published diagnostic and prognostic models. It is also the field in which development and external validation results are most often reported side by side.
 
@@ -23,7 +23,7 @@
 
 **Study type.** Observational meta-research study of published abstracts (secondary data).
 
-**Blinding.** Not applicable. The analysts did not examine the distribution of extracted AUC values before registration (see section 3, "Prior knowledge of the data").
+**Blinding.** Not applicable. The analysts did not examine the distribution of extracted AUC values before this protocol was deposited (see section 3, "Prior knowledge of the data").
 
 ## 3. Sampling plan
 
@@ -40,7 +40,7 @@
 
 Retracted publications are kept and flagged.
 
-**Existing data / prior knowledge of the data.** Before registration, the investigators:
+**Existing data / prior knowledge of the data.** Before this protocol was deposited, the investigators:
 1. ran count-only feasibility searches
 2. downloaded both corpora
 3. developed the extraction rules (version 1) on a development sample of 200 imaging AI abstracts (random, seed 2026)
@@ -54,18 +54,18 @@ Retracted publications are kept and flagged.
    - development sample 5: 100 imaging AI + 200 control abstracts (seed 2046); validation sample 5 (seed 2047)
 9. kept a suite of constructed and development-sample test sentences covering known pitfalls (`Analise/test_aucx.py`; 113 cases at the version 2 freeze, 165 at the version 5 freeze)
 10. applied the accepted version (5) to both corpora and recorded only record counts and the number of extracted values (imaging AI: 26,115 records, 23,104 eligible, 77,033 values; control: 52,148 records, 43,448 eligible, 106,103 values)
-11. wrote and tested all analysis code on simulated data only (`Analise/R/sim_data.R`), and changed the model of the expected distribution on the basis of those simulations (section 5). The analysis scripts cannot read the real values before registration: they stop unless a file with the registration URL exists
+11. wrote and tested all analysis code on simulated data only (`Analise/R/sim_data.R`), and changed the model of the expected distribution on the basis of those simulations (section 5). The analysis scripts cannot read the real values before this protocol was deposited: they stop unless a file recording the public deposit (commit and date) exists
 12. assembled the analysis files and recorded flow counts only (for example, the number of values excluded for having fewer than 2 decimals). No histogram, quantile or other summary of the values was produced
 
 **One deviation from the revision rule.** The rules were meant to be revised only on development samples. After round 3, the investigators inspected the control-corpus false positives in validation sample 3 to describe the cause of the failure: half came from one abstract that wrote confidence intervals as "95% CI: ~0.70–0.86". Version 4 handles a tilde before CI bounds. This change was therefore informed by a validation sample. It was tested only on later, independent samples (development sample 4 and validation samples 4 and 5). No other rule change was made in response to a validation-sample discrepancy.
 
-Individual extractions in the development samples were inspected to check correctness. In the validation samples, only agreement statistics and the adjudication of discrepancies (one value at a time, in its sentence) were examined. **No histogram, summary statistic or other distributional summary of AUC values was produced or examined before registration.**
+Individual extractions in the development samples were inspected to check correctness. In the validation samples, only agreement statistics and the adjudication of discrepancies (one value at a time, in its sentence) were examined. **No histogram, summary statistic or other distributional summary of AUC values was produced or examined before this protocol was deposited.**
 
 **Sample size.** All eligible records; there is no sampling. The imaging AI corpus has 23,104 eligible abstracts and 77,033 extracted values. In simulation (section 5), this size gives 57% power for a pooled excess ratio of 1.03 and 100% for 1.07. Power is lower for external values alone (about one eighth of the values), which is a stated limitation of S1.
 
 ## 4. Variables
 
-**Extraction (rule-based, `Analise/aucx.py`, frozen at registration).** Version 1 (round 1): SHA-256 4c106e8e…211d. Version 2: b872852c…12be. Version 3: 9a74f45a…59a. Version 4: 9afbf04a…019. **Version 5 (accepted, applied to both corpora): SHA-256 975a2b68…5b67.** Full hashes are in `Dados/extractor_hashes.txt`. For each AUC point estimate the rules record:
+**Extraction (rule-based, `Analise/aucx.py`, frozen when this protocol was deposited).** Version 1 (round 1): SHA-256 4c106e8e…211d. Version 2: b872852c…12be. Version 3: 9a74f45a…59a. Version 4: 9afbf04a…019. **Version 5 (accepted, applied to both corpora): SHA-256 975a2b68…5b67.** Full hashes are in `Dados/extractor_hashes.txt`. For each AUC point estimate the rules record:
 - the value
 - decimals as written
 - percentage format
@@ -95,7 +95,7 @@ Confidence interval bounds, standard deviations, AUC differences, P values, othe
 - **Method A:** the rule-based extractor (frozen version).
 - **Method B:** an independent read of each abstract by a large language model (Claude, Anthropic), instructed to read as a human reviewer would, without code. The prompt is fixed and published. The reader sees only the title and abstract: not the corpus, not the rule output. Abstracts are given in random order, in batches of 50.
 - **Reference standard:** values found by both methods are accepted. Each value found by only one method, and each agreed value with a different context, is adjudicated by a separate blinded language-model adjudicator. The adjudicator sees the sentence and the full abstract, but not which method found the value. It decides whether the value is an AUC point estimate and, if so, its context.
-- **Human audit:** one investigator (V.O.) independently answers 50 randomly drawn adjudication decisions (25 value, 25 context) without seeing the adjudicator's answer. The agreement is reported.
+- **Human audit:** one investigator (V.O.) independently answers 50 randomly drawn adjudication decisions (25 value, 25 context) without seeing the adjudicator's answer. The audit of round 5 was not complete when this protocol was deposited; its agreement is reported with the results. It concerns the validation only and cannot change the frozen extractor.
 
 Validation samples 1–4 have 400 abstracts each:
 - 300 imaging AI abstracts, stratified by period and by presence of external validation terms
@@ -135,7 +135,7 @@ In round 5 the adjudicators left 4 of 379 items unanswered. These were sent, wit
 
 The same model, centred on 0.75 and 0.85, gives the expected counts for the placebo thresholds.
 
-*Why not one global spline.* An earlier draft of this plan used a single Poisson model with a natural cubic spline over 0.50–1.00 (degrees of freedom 4–12 by AIC), as in White et al. Before registration we tested both models on simulated data with no excess at any threshold (`Analise/R/sim_power.R`; no real value was used). With about 68,000 values in 23,000 abstracts and 200 simulated data sets, the global spline gave a mean pooled excess ratio of 1.03 and a 95% CI lower bound above 1 in 54% of data sets, because it cannot follow the bend of the distribution near its mode. The local quadratic model gave a mean of 0.995 and a lower bound above 1 in 1% of data sets. With a planted excess, the local model detected a mean pooled excess ratio of 1.03 in 57% of data sets and of 1.07 in 100%. When the planted deficit reached two bins below a threshold, the placebo thresholds were flagged in 10% of data sets under the local model, so a small placebo excess can also reflect a deficit wider than one bin (see sensitivity analysis 8). The global spline is kept as a sensitivity analysis for comparability with White et al.
+*Why not one global spline.* An earlier draft of this plan used a single Poisson model with a natural cubic spline over 0.50–1.00 (degrees of freedom 4–12 by AIC), as in White et al. Before this protocol was deposited we tested both models on simulated data with no excess at any threshold (`Analise/R/sim_power.R`; no real value was used). With about 68,000 values in 23,000 abstracts and 200 simulated data sets, the global spline gave a mean pooled excess ratio of 1.03 and a 95% CI lower bound above 1 in 54% of data sets, because it cannot follow the bend of the distribution near its mode. The local quadratic model gave a mean of 0.995 and a lower bound above 1 in 1% of data sets. With a planted excess, the local model detected a mean pooled excess ratio of 1.03 in 57% of data sets and of 1.07 in 100%. When the planted deficit reached two bins below a threshold, the placebo thresholds were flagged in 10% of data sets under the local model, so a small placebo excess can also reflect a deficit wider than one bin (see sensitivity analysis 8). The global spline is kept as a sensitivity analysis for comparability with White et al.
 
 **Primary outcome.** The pooled excess ratio: the sum of observed counts in [0.70, 0.71), [0.80, 0.81) and [0.90, 0.91) divided by the sum of expected counts. Threshold-specific excess ratios, and deficit ratios for the bins just below, are reported alongside.
 
@@ -173,8 +173,8 @@ The same model, centred on 0.75 and 0.85, gives the expected counts for the plac
 
 ## 6. Other
 
-**Software.** Python 3 (extraction, data assembly, figures) and R 4.5 (analysis: splines, quantreg, lme4, glmmTMB). The analysis scripts refuse to read the real values until a file holding the registration URL exists.
+**Software.** Python 3 (extraction, data assembly, figures) and R 4.5 (analysis: splines, quantreg, lme4, glmmTMB). The analysis scripts refuse to read the real values until a file recording the public deposit (commit and date) exists.
 
-**Data and code sharing.** Code, PMIDs, extracted values and validation data will be deposited at [repository] on submission.
+**Data and code sharing.** Code, PMIDs, extracted values and validation data are deposited at https://github.com/ohnsvictor/auc-threshold-excess. The repository holds the code, PMIDs and validation data when this protocol was deposited; the extracted values and results are added after the deposit.
 
 **Deviations.** Any deviation from this plan will be reported in the manuscript with its reason.
