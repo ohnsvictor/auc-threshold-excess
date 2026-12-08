@@ -9,8 +9,11 @@ cat("== one-decimal values (excluded by protocol), count by value ==\n"); print(
 cat("== last digit of 2-decimal values (digit preference) ==\n"); print(round(prop.table(table(round(roc[decimals == 2]$value * 100) %% 10)), 3))
 cat("== last digit of 3-decimal values ==\n"); print(round(prop.table(table(round(roc[decimals == 3]$value * 1000) %% 10)), 3))
 f <- function(d, lab) { bt <- cluster_boot(list(d), grid, function(cl) er_stats(cl[[1]], grid)[c("excess_0.70","excess_0.80","excess_0.90","excess_pooled","deficit_pooled","placebo_excess_pooled")], B = 1000)
-  x <- ci_table(bt); cat(lab, "n =", nrow(d), "\n"); print(x[, .(stat, ci = sprintf("%.2f (%.2f, %.2f)", estimate, lo, hi))]) }
-f(roc[decimals >= 1], "POST HOC: including one-decimal values")
-f(roc[decimals >= 3], "three or more decimals")
+  x <- ci_table(bt); cat(lab, "n =", nrow(d), "\n"); print(x[, .(stat, ci = sprintf("%.2f (%.2f, %.2f)", estimate, lo, hi))])
+  OUT[[lab]] <<- cbind(analysis = lab, values = nrow(d), abstracts = uniqueN(d$pmid), x) }
+OUT <- list()
+f(roc[decimals >= 1], "Imaging AI, including one-decimal values")
+f(roc[decimals >= 3], "Imaging AI, three or more decimals")
 ctrl <- read_values(cfg, "ctrl"); cr <- ctrl[metric == "roc" & value >= 0.5 & value <= 0.999]
-f(cr[decimals >= 3], "CONTROL three or more decimals"); f(cr[decimals >= 1], "CONTROL POST HOC including one-decimal")
+f(cr[decimals >= 3], "Control, three or more decimals"); f(cr[decimals >= 1], "Control, including one-decimal values")
+fwrite(rbindlist(OUT), "../../Resultados/final/exploratory/posthoc_one_decimal.csv")
