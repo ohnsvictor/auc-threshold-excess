@@ -54,12 +54,14 @@ Retracted publications are kept and flagged.
    - development sample 5: 100 imaging AI + 200 control abstracts (seed 2046); validation sample 5 (seed 2047)
 9. kept a suite of constructed and development-sample test sentences covering known pitfalls (`Analise/test_aucx.py`; 113 cases at the version 2 freeze, 165 at the version 5 freeze)
 10. applied the accepted version (5) to both corpora and recorded only record counts and the number of extracted values (imaging AI: 26,115 records, 23,104 eligible, 77,033 values; control: 52,148 records, 43,448 eligible, 106,103 values)
+11. wrote and tested all analysis code on simulated data only (`Analise/R/sim_data.R`), and changed the model of the expected distribution on the basis of those simulations (section 5). The analysis scripts cannot read the real values before registration: they stop unless a file with the registration URL exists
+12. assembled the analysis files and recorded flow counts only (for example, the number of values excluded for having fewer than 2 decimals). No histogram, quantile or other summary of the values was produced
 
 **One deviation from the revision rule.** The rules were meant to be revised only on development samples. After round 3, the investigators inspected the control-corpus false positives in validation sample 3 to describe the cause of the failure: half came from one abstract that wrote confidence intervals as "95% CI: ~0.70–0.86". Version 4 handles a tilde before CI bounds. This change was therefore informed by a validation sample. It was tested only on later, independent samples (development sample 4 and validation samples 4 and 5). No other rule change was made in response to a validation-sample discrepancy.
 
 Individual extractions in the development samples were inspected to check correctness. In the validation samples, only agreement statistics and the adjudication of discrepancies (one value at a time, in its sentence) were examined. **No histogram, summary statistic or other distributional summary of AUC values was produced or examined before registration.**
 
-**Sample size.** All eligible records; there is no sampling. Feasibility counts suggest about 40,000–60,000 values in the AI corpus. A simulation-based power estimate is reported in the supplement.
+**Sample size.** All eligible records; there is no sampling. The imaging AI corpus has 23,104 eligible abstracts and 77,033 extracted values. In simulation (section 5), this size gives 57% power for a pooled excess ratio of 1.03 and 100% for 1.07. Power is lower for external values alone (about one eighth of the values), which is a stated limitation of S1.
 
 ## 4. Variables
 
@@ -127,27 +129,29 @@ In round 5 the adjudicators left 4 of 379 items unanswered. These were sent, wit
 
 **Binning.** Values are assigned to bins of width 0.01, closed on the left: [0.50, 0.51), …, [0.99, 1.00). A 2-decimal value is assigned to its own bin.
 
-**Expected distribution.** Poisson generalised linear model of bin counts on a natural cubic spline of bin midpoint. The fit excludes 10 bins:
+**Expected distribution.** For each threshold, a local quadratic Poisson regression of bin counts on bin midpoint, fitted to the bins within ±0.07 of that threshold. The fit leaves out 10 bins, which are then predicted:
 - threshold bins [0.69, 0.70), [0.70, 0.71), [0.79, 0.80), [0.80, 0.81), [0.89, 0.90), [0.90, 0.91)
 - placebo bins [0.74, 0.75), [0.75, 0.76), [0.84, 0.85), [0.85, 0.86)
 
-The degrees of freedom (4–12) are chosen by AIC on the full analysis set and then held fixed in all bootstrap replicates and subgroup analyses.
+The same model, centred on 0.75 and 0.85, gives the expected counts for the placebo thresholds.
+
+*Why not one global spline.* An earlier draft of this plan used a single Poisson model with a natural cubic spline over 0.50–1.00 (degrees of freedom 4–12 by AIC), as in White et al. Before registration we tested both models on simulated data with no excess at any threshold (`Analise/R/sim_power.R`; no real value was used). With about 68,000 values in 23,000 abstracts and 200 simulated data sets, the global spline gave a mean pooled excess ratio of 1.03 and a 95% CI lower bound above 1 in 54% of data sets, because it cannot follow the bend of the distribution near its mode. The local quadratic model gave a mean of 0.995 and a lower bound above 1 in 1% of data sets. With a planted excess, the local model detected a mean pooled excess ratio of 1.03 in 57% of data sets and of 1.07 in 100%. When the planted deficit reached two bins below a threshold, the placebo thresholds were flagged in 10% of data sets under the local model, so a small placebo excess can also reflect a deficit wider than one bin (see sensitivity analysis 8). The global spline is kept as a sensitivity analysis for comparability with White et al.
 
 **Primary outcome.** The pooled excess ratio: the sum of observed counts in [0.70, 0.71), [0.80, 0.81) and [0.90, 0.91) divided by the sum of expected counts. Threshold-specific excess ratios, and deficit ratios for the bins just below, are reported alongside.
 
-**Inference.** 95% CIs come from a cluster bootstrap with abstracts as the resampling unit (2,000 replicates, percentile intervals, spline refitted in each replicate). H1 is supported if the lower bound of the pooled excess ratio's 95% CI is >1.
+**Inference.** 95% CIs come from a cluster bootstrap with abstracts as the resampling unit (2,000 replicates, percentile intervals, expected distribution refitted in each replicate). H1 is supported if the lower bound of the pooled excess ratio's 95% CI is >1.
 
 **Complementary caliper test.** At each threshold t, the number of values in [t, t+δ) is compared with [t−δ, t) for δ = 0.01 and 0.02. The test is binomial, with the null proportion adjusted for the local slope of the fitted expected distribution.
 
 **Secondary analyses.**
-- **S1 (H2).** Excess ratios by context: development or internal (training + internal) vs external. Unspecified context is excluded from S1. The primary analysis uses sentence-level context only. A sensitivity analysis adds abstract-level inference (see section 4). The difference is tested with a Poisson model including a bin-type × context interaction, with bootstrap CIs.
+- **S1 (H2).** Excess ratios by context: development or internal (training + internal) vs external. Unspecified context is excluded from S1. The primary analysis uses sentence-level context only. A sensitivity analysis adds abstract-level inference (see section 4). The contrast is the ratio of the pooled excess ratios (development or internal / external), with a bootstrap CI in which the same resampled abstracts feed both groups.
 - **S2 (H3).** The same pipeline applied to the control corpus. Ratio of pooled excess ratios (AI / control) with bootstrap CIs.
 - **S3 (H4).** Excess ratios at 0.75 and 0.85.
-- **S4.** Within-abstract internal-to-external difference among abstracts reporting both: median and IQR, with trend by year and area (linear mixed model with a journal random intercept).
-- **S5 (H5).** Quantile regression (τ = 0.1, 0.5, 0.9) of AUC on log10 of the number of patients, adjusted for context, area, method and year.
-- **S6 (H6).** Pooled excess ratio by period: 2012–2017, 2018–2020, 2021–2023, 2024–2026.
+- **S4.** Within-abstract internal-to-external difference among abstracts reporting both. For each abstract, the mean of its internal-validation values minus the mean of its external values (sentence-level context; values of the proposed or combined model, comparators excluded). Median and IQR, with trend by year and area (linear mixed model with a journal random intercept).
+- **S5 (H5).** Quantile regression (τ = 0.1, 0.5, 0.9) of AUC on log10 of the number of patients, adjusted for context, area, method and year. CIs from a cluster bootstrap of abstracts (500 replicates).
+- **S6 (H6).** Pooled excess ratio by period: 2012–2017, 2018–2020, 2021–2023, 2024–2026. The proportion of values ≥0.90 by publication year is described for both corpora.
 - **S7.** Among values within ±0.02 of a threshold: multilevel logistic regression (journal random intercept) for lying at or above the threshold. Covariates: context, role, area, modality, method, radiology vs other journal, region of the first author, log sample size, reporting of a CI, and period.
-- **S8.** Relative citation ratio: abstracts whose highest AUC is just at or above a threshold vs just below it. Negative binomial model adjusted for year, journal and area.
+- **S8.** Citations: abstracts whose highest AUC lies in the bin just above a threshold vs the bin just below it. The outcome of the model is the citation count (iCite), in a negative binomial model adjusted for publication year and area, with a journal random intercept. The relative citation ratio is not a count and is missing for recent articles, so it is described by group (median, IQR) and not modelled.
 - **H7 (exploratory).** Excess ratio by role.
 
 **Sensitivity analyses.**
@@ -158,9 +162,10 @@ The degrees of freedom (4–12) are chosen by AIC on the full analysis set and t
 5. excluding 2026 (partial year)
 6. excluding retracted publications and the mass-retraction journals
 7. including the C-statistic and C-index
-8. spline df ±2, 0.005 bins, and a kernel density estimate of the expected distribution
+8. other specifications of the expected distribution: local windows of ±0.06 and ±0.08; local cubic fit (±0.08); a wider exclusion zone (bins within 0.02 of a threshold left out of the fit, window ±0.08), in case the deficit below a threshold extends beyond one bin; the global spline (df 4–12 by AIC); a kernel density estimate; and bins of 0.005 (values with 3 or more decimals)
 9. excluding range endpoints
 10. the method of White et al. applied to our data, if their code is available
+11. extraction error by bin: in validation sample 5, precision and recall of the extractor for values in the bins just above a threshold, just below a threshold, and elsewhere (descriptive; it shows whether extraction errors could produce an excess)
 
 **Multiplicity.** H1 is the single confirmatory test. All other analyses are secondary or exploratory and are reported with 95% CIs, without adjustment, and are interpreted as such.
 
@@ -168,7 +173,7 @@ The degrees of freedom (4–12) are chosen by AIC on the full analysis set and t
 
 ## 6. Other
 
-**Software.** Python 3 (extraction) and R 4.5 (analysis: splines, boot, quantreg, glmmTMB).
+**Software.** Python 3 (extraction, data assembly, figures) and R 4.5 (analysis: splines, quantreg, lme4, glmmTMB). The analysis scripts refuse to read the real values until a file holding the registration URL exists.
 
 **Data and code sharing.** Code, PMIDs, extracted values and validation data will be deposited at [repository] on submission.
 
