@@ -17,7 +17,7 @@ FIG = ROOT / "Figuras"; TAB = ROOT / "Tabelas"
 FIG.mkdir(exist_ok=True); TAB.mkdir(exist_ok=True)
 DASH, MINUS = "–", "−"
 
-f2 = lambda x: f"{x:.2f}".replace("-", MINUS)
+f2 = lambda x: f"{round(x + (1e-9 if x >= 0 else -1e-9), 2):.2f}".replace("-", MINUS)
 def f3(x):
     t = f"{x:.3f}"; return "0.000" if t == "-0.000" else t.replace("-", MINUS)
 ci2 = lambda lo, hi: f"{f2(lo)}, {f2(hi)}"
@@ -83,6 +83,8 @@ for c in ("ai", "ctrl"):
             v = d.value[cs == k]; N["desc"][f"ai_{k}"] = {"values": len(v), "median": v.median(), "q1": v.quantile(.25), "q3": v.quantile(.75)}
         a = d.drop_duplicates("pmid"); N["desc"]["ai_y2027"] = int((a.year > 2026).sum())
         N["desc"]["ai_npat"] = int(a.n_patients.notna().sum())
+    else:
+        N["desc"]["ctrl_npat"] = int(d.drop_duplicates("pmid").n_patients.notna().sum())
 
 # ---- Table 1 --------------------------------------------------------------------------------
 t1 = pd.read_csv(RES / "Table1.csv", keep_default_na=False)
@@ -95,7 +97,7 @@ nice = {"thoracic": "Thoracic", "abdominal": "Abdominal", "neuro": "Neurologic",
         "comparator": "Comparator", "2": "Two", "3 or more": "Three or more"}
 head1 = {"Publication period, abstracts": "Publication period", "Clinical area, abstracts": "Clinical area", "Modality, abstracts": "Imaging modality",
          "Method, abstracts": "Method", "Region of first author, abstracts": "Region of the first author",
-         "Validation context, values": "Validation context of the AUC value*", "Role, values": "Role of the AUC value", "Decimals, values": "Decimal places of the AUC value"}
+         "Validation context, values": "Validation context of the AUC value§", "Role, values": "Role of the AUC value", "Decimals, values": "Decimal places of the AUC value"}
 rows, seen = [], set()
 for r in t1.itertuples(index=False):
     ch, lv, a, c = r; a, c = a.strip().replace("-", DASH) if "(" in a and "IQR" in ch else a.strip(), c.strip().replace("-", DASH) if "IQR" in ch else c.strip()
@@ -108,14 +110,17 @@ for r in t1.itertuples(index=False):
     elif ch == "Radiology journal, abstracts":
         if lv == "TRUE": rows.append(["Published in a radiology journal†", a, c])
     elif ch == "Reports a CI, abstracts":
-        if lv == "TRUE": rows.append(["Abstract reports a CI", a, c])
+        if lv == "TRUE": rows.append(["Abstract mentions a CI", a, c])
     else:
         lab = {"No. of abstracts": "No. of abstracts", "No. of AUC values": "No. of AUC values",
-               "AUC values per abstract, median (IQR)": "AUC values per abstract‡", "No. of patients, median (IQR)": "No. of patients‡§"}[ch]
+               "AUC values per abstract, median (IQR)": "AUC values per abstract*", "No. of patients, median (IQR)": "No. of patients*‡"}[ch]
         rows.append([lab, a, c])
 # median AUC row after the values-per-abstract row
 d = N["desc"]; med = lambda k: f"{f2(d[k]['median'])} ({f2(d[k]['q1'])}{DASH}{f2(d[k]['q3'])})"
-rows.insert(3, ["Reported AUC‡", med("ai"), med("ctrl")])
+rows.insert(3, ["Reported AUC*", med("ai"), med("ctrl")])
+# "Not stated" goes last within the modality block
+i = next(k for k, r in enumerate(rows) if r[0] == "   Not stated"); j = next(k for k, r in enumerate(rows) if r[0] == "   PET or nuclear medicine")
+rows.insert(j, rows.pop(i))
 # method rows for the control corpus are not applicable
 for r in rows:
     if r[0].strip() in ("Deep learning", "Radiomics", "Other machine learning", "No method term"): r[2] = "NA"
@@ -155,6 +160,7 @@ for r in range(1, 6):
     if r == 5:
         N["val"] = {"ai_p": a["A_precision"], "ai_r": a["A_recall"], "c_p": c["A_precision"], "c_r": c["A_recall"],
                     "ctx_acc": m["context|ai"]["accuracy_A"], "ctx_kappa": m["context|ai"]["kappa_A"], "ctx_n": m["context|ai"]["n"],
+                    "ctx_sentence_only_acc": m["context|ai|sentence_only"]["accuracy_A"], "ctx_sentence_only_kappa": m["context|ai|sentence_only"]["kappa_A"],
                     "ctx_sentence_acc": m["context|ai|by_source"]["sentence"]["accuracy_A"], "ctx_sentence_n": m["context|ai|by_source"]["sentence"]["n"]}
 T["S_validation"] = VR
 
@@ -177,6 +183,7 @@ for c, lab in (("ai", "Imaging AI"), ("ctrl", "Imaging without AI (control)")):
     for r in eb[eb.corpus == c].itertuples():
         rows.append(["   " + r.bin, str(r.TP), str(r.FP), str(r.FN), f3(r.precision), f3(r.recall)])
 T["S_error"] = rows
+N["err"] = {f"{r.corpus}|{r.bin}": {"precision": r.precision, "recall": r.recall, "TP": int(r.TP), "FN": int(r.FN)} for r in eb.itertuples()}
 
 # caliper
 rows = []
@@ -206,7 +213,10 @@ rows = []
 for a in order:
     dd = sens[sens.analysis == a]; g = lambda s: N["sens"][f"{a}|{s}"]
     e, dfc, p = g("excess_pooled"), g("deficit_pooled"), g("placebo_excess_pooled")
-    rows.append([a.replace("df = 12 by AIC", "12 degrees of freedom"), n_(dd["values"].iloc[0]), f2(e[0]), ci2(e[1], e[2]), f2(dfc[0]), ci2(dfc[1], dfc[2]), f2(p[0]), ci2(p[1], p[2])])
+    lab = (a.replace("df = 12 by AIC", "degrees of freedom chosen by Akaike information criterion: 12").replace("5. Excluding 2026", "5. Excluding 2026 and 2027 (incomplete years)")
+           .replace("8e. Bins of 0.005 (values with three or more decimals)", "8e. Expected distribution fitted on bins of 0.005 (values with three or more decimals; same window of 0.01)")
+           .replace("C-statistic and C-index", "C statistic and C index"))
+    rows.append([lab, n_(dd["values"].iloc[0]), f2(e[0]), ci2(e[1], e[2]), f2(dfc[0]), ci2(dfc[1], dfc[2]), f2(p[0]), ci2(p[1], p[2])])
 T["S_sens"] = rows
 # excess ratios by threshold according to the number of decimals (prespecified and post hoc)
 def dec_row(lab, nv, get):
@@ -273,7 +283,7 @@ secs = [("Validation context (vs external validation)", [("ctxtraining", "Traini
         ("Imaging modality (vs CT)", [(t, nice.get(t[8:], t[8:])) for t in sorted(set(s7.term)) if t.startswith("modality")]),
         ("Region of the first author (vs East Asia)", [("regionEurope", "Europe"), ("regionNorth America", "North America"), ("regionOther", "Other"), ("regionUnknown", "Unknown")]),
         ("Publication period (vs 2012–2017)", [(f"period{p}", p.replace("-", DASH)) for p in ("2018-2020", "2021-2023", "2024-2026")]),
-        ("Other", [("radiology_journalTRUE", "Radiology journal"), ("reports_ciTRUE", "Abstract reports a CI"), ("logn", "No. of patients (per 10-fold increase)")])]
+        ("Other", [("radiology_journalTRUE", "Radiology journal"), ("reports_ciTRUE", "Abstract mentions a CI"), ("logn", "No. of patients (per 10-fold increase)")])]
 rows = []
 for title, terms in secs:
     rows.append([title, "", "", "", "", "", ""])
@@ -295,8 +305,8 @@ HEAD = {"T1": ["Characteristic", "Imaging AI", "Imaging without AI (control)"],
 names = {"T1": "Table1_corpus_characteristics", "T2": "Table2_excess_deficit_ratios", "S_search": "TableS1_search_strategy", "S_validation": "TableS2_validation_rounds",
          "S_sim": "TableS3_simulation", "S_error": "TableS5_extraction_error_by_bin", "S_caliper": "TableS6_caliper", "S_period": "TableS7_period_role",
          "S_sens": "TableS8_sensitivity", "S_dec": "TableS9_excess_by_decimals", "S_onedec": "TableS10_one_decimal_values",
-         "S_scan": "TableS11_threshold_scan", "S_scan_full": "TableS12_threshold_scan_all_cut_points", "S_disp": "TableS13_displaced_values",
-         "S_quant": "TableS14_quantile_regression", "S_logit": "TableS15_logistic_model", "S_cit": "TableS16_citations"}
+         "S_quant": "TableS11_quantile_regression", "S_logit": "TableS12_logistic_model", "S_cit": "TableS13_citations",
+         "S_scan": "TableS14_threshold_scan", "S_scan_full": "TableS15_threshold_scan_all_cut_points", "S_disp": "TableS16_expected_minus_observed"}
 for old in TAB.glob("Table*.csv"): old.unlink()
 for k, name in names.items():
     pd.DataFrame([[c.strip() if i else c for i, c in enumerate(r)] for r in T[k]], columns=HEAD.get(k)).to_csv(TAB / f"{name}.csv", index=False, header=k in HEAD, encoding="utf-8-sig")
