@@ -1,0 +1,251 @@
+abstract_id,pmid,corpus,period,ext_terms,year,journal
+F001,40065220,ai,2024-2026,False,2025,BMC Med Imaging
+F002,29095674,ctrl,2018-2020,False,2018,Radiology
+F003,38627269,ai,2024-2026,True,2024,J Imaging Inform Med
+F004,32351258,ctrl,2018-2020,False,2020,Proc SPIE Int Soc Opt Eng
+F005,30851501,ctrl,2018-2020,False,2019,J Clin Anesth
+F006,32755215,ctrl,2021-2023,False,2021,AJR Am J Roentgenol
+F007,26349039,ctrl,2012-2017,False,2015,Cornea
+F008,40653397,ai,2024-2026,True,2025,Ultrasound Med Biol
+F009,23239687,ai,2012-2017,False,2013,Br J Radiol
+F010,37939606,ctrl,2021-2023,False,2023,Eur J Radiol
+F011,39836272,ctrl,2024-2026,False,2025,Oral Radiol
+F012,36439410,ctrl,2021-2023,True,2022,Front Oncol
+F013,37475840,ai,2021-2023,False,2023,World J Gastroenterol
+F014,39777990,ctrl,2024-2026,False,2025,Alzheimers Dement
+F015,24819560,ctrl,2012-2017,False,2015,J Clin Monit Comput
+F016,36511373,ai,2021-2023,False,2022,J Res Health Sci
+F017,39873364,ctrl,2024-2026,False,2025,Echocardiography
+F018,25132394,ctrl,2012-2017,False,2015,BJOG
+F019,28477395,ai,2012-2017,False,2017,Med Phys
+F020,29676063,ctrl,2018-2020,False,2018,BJU Int
+F021,33789435,ctrl,2021-2023,False,2021,Vasa
+F022,41686550,ai,2024-2026,True,2026,Medicine (Baltimore)
+F023,38248225,ai,2021-2023,False,2023,Brain Sci
+F024,31795900,ctrl,2018-2020,False,2020,Stroke
+F025,36884086,ai,2021-2023,True,2023,Eur Radiol
+F026,31072590,ctrl,2018-2020,False,2019,Clin Radiol
+F027,36611159,ai,2021-2023,True,2023,BMC Med Imaging
+F028,33881570,ctrl,2021-2023,False,2021,Eur Radiol
+F029,32641989,ai,2018-2020,True,2020,Theranostics
+F030,36864077,ctrl,2021-2023,False,2023,Sci Rep
+F031,38672803,ctrl,2024-2026,False,2024,Life (Basel)
+F032,28178159,ctrl,2012-2017,False,2017,Medicine (Baltimore)
+F033,26937803,ctrl,2012-2017,False,2016,Radiology
+F034,38429188,ai,2024-2026,True,2024,Acad Radiol
+F035,33151480,ctrl,2021-2023,False,2021,Intern Emerg Med
+F036,40818205,ai,2024-2026,True,2025,Comput Biol Med
+F037,42305980,ctrl,2024-2026,False,2026,Front Med (Lausanne)
+F038,31334768,ctrl,2018-2020,False,2019,Jpn J Clin Oncol
+F039,25530159,ctrl,2012-2017,False,2015,Arch Cardiovasc Dis
+F040,32342544,ctrl,2018-2020,False,2020,JPEN J Parenter Enteral Nutr
+F041,34195686,ai,2021-2023,False,2021,Cell Rep Med
+F042,42575370,ctrl,2024-2026,False,2026,Am J Obstet Gynecol MFM
+F043,31395503,ai,2018-2020,False,2019,EBioMedicine
+F044,26081658,ctrl,2012-2017,False,2015,Zhonghua Yi Xue Za Zhi
+F045,24498092,ai,2012-2017,False,2014,PLoS One
+F046,31416421,ai,2018-2020,False,2019,BMC Med Imaging
+F047,24927326,ctrl,2012-2017,False,2014,Radiology
+F048,33850883,ctrl,2021-2023,False,2021,Ann Transl Med
+F049,40154626,ctrl,2024-2026,False,2025,Spine J
+F050,31547796,ai,2018-2020,False,2019,Stroke
+F051,37105782,ctrl,2021-2023,False,2023,Diagn Interv Imaging
+F052,29733515,ctrl,2018-2020,False,2018,Cancer Med
+F053,29572049,ai,2018-2020,True,2018,Acad Radiol
+F054,42045505,ctrl,2024-2026,False,2026,Sci Rep
+F055,34926416,ai,2021-2023,False,2021,Front Bioeng Biotechnol
+F056,42448004,ai,2024-2026,True,2026,J Am Soc Echocardiogr
+F057,39993795,ai,2024-2026,True,2025,AJNR Am J Neuroradiol
+F058,40882615,ai,2024-2026,True,2025,JMIR Med Inform
+F059,35275258,ai,2021-2023,False,2022,Eur Radiol
+F060,24877151,ctrl,2012-2017,False,2014,Biomed Res Int
+F061,27545297,ctrl,2012-2017,False,2016,Int J Urol
+F062,27828854,ctrl,2012-2017,False,2016,Medicine (Baltimore)
+F063,35525621,ai,2021-2023,True,2022,Surgery
+F064,26686837,ai,2012-2017,False,2016,Hum Brain Mapp
+F065,31605342,ai,2018-2020,True,2019,Ann Surg Oncol
+F066,36372575,ctrl,2021-2023,False,2023,Surgery
+F067,29038823,ctrl,2018-2020,False,2019,Herz
+F068,42795431,ctrl,2024-2026,False,2026,Life (Basel)
+F069,31028447,ai,2018-2020,True,2019,Eur Radiol
+F070,40393829,ai,2024-2026,True,2025,Acad Radiol
+F071,26607809,ctrl,2012-2017,False,2016,Magn Reson Med Sci
+F072,41688234,ai,2024-2026,True,2026,Lancet Digit Health
+F073,40150069,ctrl,2024-2026,False,2025,Diagnostics (Basel)
+F074,32021196,ctrl,2018-2020,False,2020,Neuropsychiatr Dis Treat
+F075,27748407,ctrl,2012-2017,False,2016,Sci Rep
+F076,24472736,ctrl,2012-2017,False,2014,EuroIntervention
+F077,25551822,ai,2012-2017,False,2015,Invest Radiol
+F078,28796544,ctrl,2012-2017,False,2017,AJR Am J Roentgenol
+F079,29475772,ai,2018-2020,False,2018,Phys Med
+F080,29170583,ai,2012-2017,False,2014,Proc SPIE Int Soc Opt Eng
+F081,26377175,ctrl,2012-2017,False,2015,Wien Klin Wochenschr
+F082,27070951,ctrl,2012-2017,False,2016,AJR Am J Roentgenol
+F083,35964169,ctrl,2021-2023,False,2023,J Back Musculoskelet Rehabil
+F084,34379762,ctrl,2021-2023,False,2022,Europace
+F085,33408509,ctrl,2018-2020,False,2020,Int J Gen Med
+F086,28674779,ctrl,2018-2020,False,2018,Med Biol Eng Comput
+F087,36067545,ctrl,2021-2023,False,2022,Clin Neurol Neurosurg
+F088,27275363,ctrl,2012-2017,False,2016,Nucl Med Mol Imaging
+F089,35158215,ctrl,2021-2023,False,2022,Eur J Radiol
+F090,32430931,ctrl,2018-2020,False,2020,Clin Endocrinol (Oxf)
+F091,40568474,ai,2024-2026,False,2025,Eur J Radiol Open
+F092,42923880,ctrl,2024-2026,False,2026,Exp Ther Med
+F093,24269261,ctrl,2012-2017,False,2013,JACC Cardiovasc Imaging
+F094,30422987,ai,2018-2020,True,2018,PLoS Med
+F095,29135365,ai,2018-2020,True,2018,Radiology
+F096,32855839,ai,2018-2020,True,2020,Transl Vis Sci Technol
+F097,28828211,ctrl,2012-2017,False,2017,Brain Behav
+F098,33143045,ctrl,2018-2020,False,2020,Cancers (Basel)
+F099,22998855,ctrl,2012-2017,False,2012,J Am Soc Echocardiogr
+F100,39220072,ai,2024-2026,False,2024,World J Gastrointest Surg
+F101,41085918,ctrl,2024-2026,False,2025,Neurol Sci
+F102,36547672,ai,2021-2023,True,2023,Eur Radiol
+F103,37978266,ai,2021-2023,True,2023,Sci Rep
+F104,29936205,ctrl,2018-2020,False,2018,World Neurosurg
+F105,30677141,ai,2018-2020,False,2019,Med Phys
+F106,42281574,ai,2024-2026,False,2026,Neurooncol Adv
+F107,28120144,ai,2012-2017,False,2017,Australas Phys Eng Sci Med
+F108,26909327,ctrl,2012-2017,False,2016,Neuroimage Clin
+F109,40848202,ctrl,2024-2026,False,2025,Insights Imaging
+F110,32150094,ai,2018-2020,False,2020,Medicine (Baltimore)
+F111,28039877,ctrl,2012-2017,False,2017,J Ultrasound Med
+F112,39555618,ai,2024-2026,True,2025,J Ultrasound Med
+F113,26159872,ctrl,2012-2017,False,2016,Eur Radiol
+F114,31587401,ai,2018-2020,True,2020,Ultrasound Obstet Gynecol
+F115,30388114,ai,2018-2020,True,2018,PLoS One
+F116,29569152,ai,2018-2020,False,2018,Osteoporos Int
+F117,39776757,ai,2024-2026,True,2025,Infect Drug Resist
+F118,42549498,ctrl,2024-2026,False,2026,Muscle Nerve
+F119,39551858,ctrl,2024-2026,False,2024,Sci Rep
+F120,35710951,ai,2021-2023,True,2022,Abdom Radiol (NY)
+F121,40869602,ai,2024-2026,False,2025,J Clin Med
+F122,39189340,ctrl,2024-2026,False,2024,J Clin Ultrasound
+F123,39874347,ai,2024-2026,False,2025,PLoS One
+F124,43041587,ctrl,2024-2026,False,2026,Sichuan Da Xue Xue Bao Yi Xue Ban
+F125,31629587,ctrl,2018-2020,False,2019,Arthroscopy
+F126,37179547,ctrl,2021-2023,False,2023,Front Neurosci
+F127,42462582,ctrl,2024-2026,False,2026,Int J Pediatr Otorhinolaryngol
+F128,27868416,ctrl,2012-2017,False,2016,Zhejiang Da Xue Xue Bao Yi Xue Ban
+F129,34569877,ctrl,2021-2023,False,2022,Int J Stroke
+F130,42608370,ctrl,2024-2026,True,2026,Arch Esp Urol
+F131,32000852,ai,2018-2020,False,2020,Cancer Imaging
+F132,27225804,ctrl,2012-2017,False,2016,Eur Heart J Cardiovasc Imaging
+F133,30171293,ctrl,2018-2020,False,2019,Abdom Radiol (NY)
+F134,28930098,ai,2012-2017,False,2017,Physiol Meas
+F135,37835591,ai,2021-2023,True,2023,Cancers (Basel)
+F136,33937811,ai,2018-2020,True,2020,Radiol Artif Intell
+F137,37711821,ctrl,2021-2023,False,2023,Quant Imaging Med Surg
+F138,42699189,ctrl,2024-2026,True,2026,Front Med (Lausanne)
+F139,37867196,ai,2021-2023,True,2023,Cancer Imaging
+F140,34472808,ctrl,2021-2023,False,2021,J Assoc Physicians India
+F141,41140455,ctrl,2024-2026,False,2025,EClinicalMedicine
+F142,42107243,ai,2024-2026,False,2026,J Electrocardiol
+F143,36682051,ai,2021-2023,True,2023,Med Phys
+F144,35847942,ai,2021-2023,False,2022,Front Oncol
+F145,36081257,ctrl,2021-2023,False,2022,Neuroimage Clin
+F146,40891579,ctrl,2024-2026,True,2025,Cancer Med
+F147,23926232,ctrl,2012-2017,False,2014,Acta Radiol
+F148,25084451,ctrl,2012-2017,False,2014,PLoS One
+F149,29132056,ctrl,2018-2020,False,2018,J Crit Care
+F150,39669380,ctrl,2024-2026,False,2025,Asia Pac J Sports Med Arthrosc Rehabil Technol
+F151,33582446,ctrl,2021-2023,False,2021,Atherosclerosis
+F152,42711449,ctrl,2024-2026,False,2026,J Neurol
+F153,32560558,ai,2018-2020,True,2020,Cancers (Basel)
+F154,33522401,ctrl,2021-2023,False,2021,Neurorehabil Neural Repair
+F155,27336407,ctrl,2012-2017,False,2017,Dig Surg
+F156,42460741,ctrl,2024-2026,False,2026,Cardiovasc Ther
+F157,33585983,ctrl,2021-2023,True,2021,Acta Neuropathol
+F158,38097460,ctrl,2024-2026,False,2024,Clin Radiol
+F159,34695034,ctrl,2021-2023,False,2021,Clin Transl Gastroenterol
+F160,36169378,ctrl,2021-2023,False,2022,Br J Radiol
+F161,36071627,ctrl,2021-2023,False,2023,Acta Radiol
+F162,28468952,ai,2012-2017,False,2017,Clin Sci (Lond)
+F163,33171758,ai,2018-2020,False,2020,Diagnostics (Basel)
+F164,31327491,ctrl,2018-2020,False,2019,Ultrasound Med Biol
+F165,36142924,ctrl,2021-2023,False,2022,J Clin Med
+F166,29726693,ctrl,2018-2020,False,2019,Acta Radiol
+F167,24002015,ctrl,2012-2017,False,2013,Eur J Gastroenterol Hepatol
+F168,41981403,ai,2024-2026,False,2026,BMC Med Imaging
+F169,32659847,ctrl,2021-2023,True,2021,Hepatology
+F170,33816155,ai,2021-2023,False,2021,Quant Imaging Med Surg
+F171,29495995,ctrl,2018-2020,False,2018,J Am Coll Cardiol
+F172,42599631,ctrl,2024-2026,False,2026,Int J Cardiovasc Imaging
+F173,35933266,ctrl,2021-2023,False,2023,Eur Urol Oncol
+F174,31522571,ctrl,2021-2023,False,2021,J Matern Fetal Neonatal Med
+F175,31124387,ctrl,2018-2020,False,2019,Scand J Urol
+F176,32613287,ai,2018-2020,False,2020,Eur Radiol
+F177,31418085,ctrl,2018-2020,False,2020,Eur Radiol
+F178,27450878,ctrl,2012-2017,False,2016,JACC Cardiovasc Imaging
+F179,31921377,ctrl,2018-2020,False,2019,World J Oncol
+F180,39778405,ctrl,2024-2026,False,2024,Ann Pediatr Endocrinol Metab
+F181,30595404,ctrl,2018-2020,False,2019,J Cardiol
+F182,29233836,ai,2012-2017,False,2017,Circ Cardiovasc Imaging
+F183,33034427,ai,2018-2020,False,2020,Brain Behav
+F184,41951920,ctrl,2024-2026,False,2026,Ir J Med Sci
+F185,34113162,ctrl,2021-2023,False,2021,Int J Gen Med
+F186,28815337,ctrl,2018-2020,False,2018,Abdom Radiol (NY)
+F187,38577327,ai,2024-2026,False,2024,Front Oncol
+F188,37875818,ai,2021-2023,False,2023,BMC Cancer
+F189,27993161,ai,2012-2017,False,2016,Breast Cancer Res
+F190,33121150,ctrl,2018-2020,False,2020,Diagnostics (Basel)
+F191,32666239,ctrl,2018-2020,False,2020,EJNMMI Res
+F192,35881182,ai,2021-2023,True,2023,Eur Radiol
+F193,28833519,ctrl,2012-2017,False,2017,Echocardiography
+F194,36723408,ctrl,2021-2023,False,2023,J Comput Assist Tomogr
+F195,32353417,ai,2018-2020,False,2020,Chest
+F196,36853176,ctrl,2021-2023,False,2023,Radiology
+F197,36452488,ai,2021-2023,True,2022,Front Oncol
+F198,30573458,ai,2018-2020,False,2019,AJNR Am J Neuroradiol
+F199,39582539,ctrl,2024-2026,True,2024,Front Oncol
+F200,32612953,ai,2018-2020,False,2020,Front Oncol
+F201,34703102,ai,2021-2023,True,2021,J Med Phys
+F202,31249451,ctrl,2018-2020,False,2019,World J Gastroenterol
+F203,36737714,ctrl,2021-2023,False,2023,BMC Endocr Disord
+F204,42192941,ai,2024-2026,False,2026,Cancers (Basel)
+F205,38223091,ctrl,2024-2026,False,2024,Quant Imaging Med Surg
+F206,39971793,ctrl,2024-2026,False,2025,Eur Radiol
+F207,32727933,ctrl,2018-2020,True,2020,Aging (Albany NY)
+F208,34856704,ctrl,2021-2023,False,2021,Zhonghua Yi Xue Za Zhi
+F209,30091709,ctrl,2018-2020,False,2018,Diagn Interv Radiol
+F210,31624935,ai,2018-2020,True,2019,Eur Radiol Exp
+F211,40940904,ai,2024-2026,True,2025,Cancers (Basel)
+F212,25333385,ctrl,2012-2017,False,2015,J Endourol
+F213,40826005,ctrl,2024-2026,False,2025,BMC Infect Dis
+F214,28818780,ctrl,2012-2017,False,2017,J Crit Care
+F215,38396432,ctrl,2024-2026,False,2024,Diagnostics (Basel)
+F216,30502076,ai,2018-2020,False,2019,Acad Radiol
+F217,38818775,ctrl,2024-2026,False,2024,Echocardiography
+F218,31637481,ctrl,2018-2020,False,2020,Eur J Nucl Med Mol Imaging
+F219,35366706,ai,2021-2023,False,2022,Ann Surg Oncol
+F220,41079026,ai,2024-2026,True,2025,EClinicalMedicine
+F221,34830759,ai,2021-2023,False,2021,Cancers (Basel)
+F222,36010193,ctrl,2021-2023,False,2022,Diagnostics (Basel)
+F223,26228175,ai,2012-2017,False,2015,Sci Rep
+F224,23570934,ai,2012-2017,False,2013,Acad Radiol
+F225,36600122,ai,2021-2023,True,2023,Eur Radiol
+F226,37121929,ai,2021-2023,False,2023,Eur Radiol
+F227,41883992,ctrl,2024-2026,True,2026,Cancer Manag Res
+F228,22890595,ctrl,2012-2017,False,2013,Ann Surg Oncol
+F229,32311598,ctrl,2018-2020,False,2020,Radiother Oncol
+F230,33662842,ctrl,2021-2023,False,2021,Eur J Radiol
+F231,30402706,ctrl,2018-2020,False,2019,Eur Radiol
+F232,24866608,ctrl,2012-2017,False,2014,J Ultrasound Med
+F233,29915779,ctrl,2018-2020,False,2018,Front Pediatr
+F234,23562088,ctrl,2012-2017,False,2013,J Am Soc Echocardiogr
+F235,41000351,ai,2024-2026,False,2025,Front Psychiatry
+F236,37854097,ai,2021-2023,False,2023,J Med Imaging (Bellingham)
+F237,35635611,ai,2021-2023,False,2022,Phys Eng Sci Med
+F238,37029083,ai,2021-2023,True,2023,Liver Transpl
+F239,25563251,ai,2012-2017,False,2015,Med Phys
+F240,39380892,ai,2024-2026,False,2024,Acta Radiol Open
+F241,40772869,ai,2024-2026,False,2026,Global Spine J
+F242,30928472,ai,2018-2020,True,2019,Diagn Interv Imaging
+F243,38937340,ai,2024-2026,False,2024,Abdom Radiol (NY)
+F244,32120229,ai,2018-2020,True,2020,Lung Cancer
+F245,25974958,ai,2012-2017,False,2015,IEEE J Biomed Health Inform
+F246,36217608,ctrl,2021-2023,True,2022,Andrologia
+F247,40632263,ctrl,2024-2026,False,2025,Acta Neurochir Suppl
+F248,25189335,ctrl,2012-2017,True,2015,J Foot Ankle Surg
+F249,30921664,ctrl,2018-2020,False,2019,J Surg Res
+F250,29541833,ctrl,2018-2020,False,2018,Abdom Radiol (NY)
