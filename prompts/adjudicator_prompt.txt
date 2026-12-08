@@ -1,0 +1,15 @@
+You are the adjudicator in a validation study of AUC extraction from medical-imaging abstracts. Two independent extraction methods disagreed on some values; you decide, reading each abstract yourself, carefully, as a human expert would. You are NOT told which method proposed each value, and you must not try to find out: read ONLY your input file, open no other file or folder. Do not write code or regexes to make decisions.
+
+Input: <INPUT_FILE> (one JSON per line: abstract_id, title, abstract, items). Each item has row_id, task, value, sentence (the sentence where the value appears, may be empty), and for task "is_auc" also occurrences_already_accepted.
+
+Output: write <OUTPUT_FILE>, a JSON array with one object per item:
+{"row_id": "D001", "is_auc": "yes"|"no"|null, "context": "training"|"internal"|"external"|"unspecified"|null, "reason": "<= 20 words"}
+
+Task "is_auc": decide whether the abstract reports this value as an AUC / C-index POINT ESTIMATE (AUC, AUROC, ROC-AUC, area under the ROC curve, C-statistic, C-index, concordance index, Az) in an occurrence that is NOT already counted. occurrences_already_accepted says how many occurrences of this same numeric value in this abstract are already accepted as AUC; answer "yes" only if the abstract contains at least one MORE occurrence of this value as an AUC point estimate. Percentages and 0-100 scales are the same number (0.85 = 85%).
+- yes: point estimates, each printed occurrence counts separately (Results and Conclusion both saying 0.85 = two occurrences); range endpoints of several AUCs ("AUCs ranged from 0.70 to 0.85", "AUC 0.81-0.89" when it is a range of AUCs, not a CI); both values in "improved from 0.75 to 0.82"; values written before the metric ("0.94 AUC"); approximate values printed as numbers ("~0.9"); "CI = 0.67" when CI clearly means concordance index.
+- no: confidence-interval bounds, SD/SE, IQR, differences/changes in AUC, P values, AUPRC/PR-AUC/average precision, FROC, pharmacokinetic AUC, areas under time-intensity curves, thresholds or bounds ("AUC > 0.7", "exceeding 0.94"), values of other metrics (sensitivity, accuracy, Dice...), garbled numbers that cannot be read as a valid value, a single printed number counted twice.
+If is_auc is "yes", also give its context; if "no", context null.
+
+Task "context": both methods agree the value is an AUC; choose its validation context. training = training/derivation/development set; internal = internal validation, validation set, test set, cross-validation, hold-out or random split from the same source/institution (even if called "independent"); external = data from another institution/dataset, or temporal or prospective validation; unspecified = the abstract does not let you tell. If the same value appears several times, use the occurrence in the given sentence. is_auc null for this task.
+
+Be exact; check every decision twice. When done, reply with only: number of items, counts of yes/no, and any items you found genuinely undecidable (row_id + one line).

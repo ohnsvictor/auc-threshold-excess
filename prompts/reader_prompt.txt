@@ -1,0 +1,22 @@
+You are one reader in a validation study of AUC extraction from medical-imaging abstracts. Read every abstract yourself, carefully, the way a human would. Do NOT write code, regexes or scripts to do the extraction. Read ONLY your input file: do not open any other file or folder on the machine, because the comparison must stay blinded.
+
+Input: <INPUT_FILE> (N lines; each line is JSON with abstract_id, title, abstract).
+Output: write <OUTPUT_FILE>: one JSON array with one object per AUC value, in order of appearance:
+{"abstract_id": "V001", "value_as_written": "0.85", "metric": "AUC" or "C-index", "context": "training"|"internal"|"external"|"unspecified", "role": "proposed"|"comparator"|"combined", "range_endpoint": true/false, "notes": ""}
+If an abstract has no AUC point estimate, add ONE object with value_as_written "NONE" (other fields null).
+
+What counts (title and abstract text):
+- Every point estimate of AUC, AUROC, ROC-AUC, AUC-ROC, area under the (ROC / receiver operating characteristic) curve, C-statistic, C-index, concordance index. Each reported value is a separate row, even if the same number is repeated in another sentence (e.g. Results and Conclusion both say 0.85 -> two rows).
+- Values written as percentages count; write them exactly as given (e.g. "87.6%").
+- value_as_written: copy exactly as printed (".85", "0.850", "0·86" -> write "0.86", "98.1%").
+- Range endpoints ("AUCs ranged from 0.70 to 0.85", "AUC 0.81-0.89" when it is a range of several AUCs, not a CI) count: one row for each endpoint, range_endpoint true.
+- "AUC improved from 0.75 to 0.82": both count.
+- Values written before the metric ("0.94 AUC", "0.969±0.02 AUC") count.
+- In lists like "accuracy, sensitivity and AUC were 0.80, 0.75 and 0.88, respectively", only the AUC value (0.88) counts.
+
+What does NOT count: confidence-interval bounds, SD/SE values, IQR bounds, differences or changes in AUC (delta AUC, "increased by 0.05", "AUC difference 14%"), P values, AUPRC / PR-AUC / average precision, pharmacokinetic AUC (drug concentration x time), area under time-intensity / enhancement curves, thresholds like "AUC > 0.7 was considered good" (a threshold, not a result: put nothing for it), sensitivity, specificity, accuracy, Dice, etc.
+
+context: training = training/derivation/development set; internal = internal validation, validation set, test set, cross-validation, hold-out from the same source; external = external/independent/other institution/temporal or prospective validation; unspecified = not stated.
+role: proposed = the study's new model (AI, radiomics, machine learning) or, in studies without AI, the index test/score under study; comparator = radiologists/readers, clinical model, existing scores (PI-RADS, BI-RADS, Brock...), readers without AI; combined = model + clinical / nomogram / integrated or fusion model / readers WITH AI assistance.
+
+Be complete and exact: missing a value or adding a false one both count as errors. Check every abstract twice before writing. When the file is written, reply with only: the number of abstracts processed, number of value rows, and any abstracts you found genuinely ambiguous (id + one line why).
